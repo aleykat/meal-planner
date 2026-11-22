@@ -1,153 +1,81 @@
-// Week of 2026-11-16 — generated 2026-11-13 (Fri) for a Saturday Nov 14 curbside shop, H-E-B Irving #817.
-// Ad cycle through Tue 11/17 (ads/ad-2026-11-13.json). A freezer week by request: Mon banked orange chicken + egg rolls
-// Tue flex (the teen's freezer meal), Wed meatball subs from the banked meatballs, Thu shrimp po' boys
-// (2 banked breaded-shrimp boxes + 1 new) with homemade remoulade, Fri hot dog night, Sat unplanned,
-// Sun sous vide shrimp scampi from the banked 2 lb bag. Five cooked dinners: the planned Sunday was chosen at design 11/13.
-// Prices VERIFIED 11/13 from heb.com search (curbside prices; the list page shows $158.30 in-store).
-// Two meals are over the $22.50 line (subs, po' boys): both accepted at design 11/13.
+// Week of 2026-11-23 — generated 2026-11-19 (Thu) for a Sunday Nov 22 curbside shop, H-E-B Irving #817.
+// Thanksgiving week, but not a holiday dinner and no turkey (declined at design 11/19). Seven dinners, NO flex night (decided at design 11/19):
+// Mon sous vide sirloin (banked 3.79 lb) with honey-butter carrots, Tue hot dog night (3 eaters), Wed chicken fajitas (the second adult cooks),
+// Thu smothered chicken from the banked breast, Fri andouille + shrimp jambalaya, Sat sous vide carnitas tacos with cranberry-jalapeño salsa,
+// Sun smash burgers. Six cooked dinners plus hot dogs.
+// Ad cycle through 11/26 (ads/ad-2026-11-19.json). Meal Deal free items are on the list as $0 lines (shrimp, gravy, steamable green beans).
+// Prices VERIFIED 11/19 from heb.com search (curbside prices); the list page shows $211.90 in-store because it prices the 3 free items at full.
+// One meal is over the $22.50 line (Mon sirloin, the banked bag costed whole at its paid price).
 const WEEK_DATA = {
-  week: "2026-11-16",
-  title: "Week of Nov 16 — Orange Chicken & Egg Rolls, Meatball Subs, Shrimp Po' Boys with Creole Remoulade, Hot Dog Night, and Sous Vide Shrimp Scampi (Tue flex)",
-  store: "H-E-B Irving #817 · curbside Saturday Nov 14",
-  adNote: "Ad through Tue 11/17. This week runs mostly on the freezer (orange chicken, egg rolls, meatballs, breaded shrimp, raw shrimp), so the ad mostly doesn't apply. Food-safety check: nothing active touches this menu.",
-  shopDay: "Saturday Nov 14",
+  week: "2026-11-23",
+  title: "Week of Nov 23 — Sous Vide Sirloin, Hot Dog Night, Chicken Fajitas, Jambalaya, Sous Vide Carnitas, and Smash Burgers (Thanksgiving week, no flex night)",
+  store: "H-E-B Irving #817 · curbside Sunday Nov 22",
+  adNote: "Ad through Thu 11/26. Three free Meal Deal items are on the list: shrimp with the andouille, Pioneer gravy with the Idahoan mashed, and steamable green beans with the thin-sliced chicken. Food-safety check: nothing active touches this menu.",
+  shopDay: "Sunday Nov 22",
   meals: [
     {
-      id: "orangechicken",
-      slot: "Dinner 1 · Mon Nov 16 — 2 adults incl. our guest + the teen + 1 kid (heat and serve)",
-      night: "2026-11-16",
-      title: "H-E-B Orange Chicken & Chicken Egg Rolls with Jasmine Rice and Air-Fryer Broccoli",
-      time: "~15 min hands-on (~30 min total)",
-      equipment: ["Oven or air fryer", "Rice cooker"],
-      cost: { est: 22.30, servings: 4, note: "PLANNED: $8.27 NEW SPEND — H-E-B Organics Thai Jasmine Rice 2 lb $4.17 (about 2 cups used, ~$1.80; the rest stays in the pantry), Fresh Broccoli Crowns x3 (~0.6 lb each) ~$4.10 (by weight, ~10% over the listed $1.24 each). Banked at paid price ~$16.20: H-E-B orange chicken 24 oz $7.26, H-E-B chicken egg rolls 12 ct $8.94 (both from the 11/8 Asian Meal Deal). Oil and salt ~$0.20. Just under the $22.50 line." },
-      nutrition: { serving: "~6 oz orange chicken with sauce, 2-3 egg rolls, 1 cup jasmine rice, ~1 cup broccoli", calories: 980, protein: 38, carbs: 128, fat: 34 },
+      id: "svsirloin",
+      slot: "Dinner 1 · Mon Nov 23 — 4 incl. our guest",
+      night: "2026-11-23",
+      title: "Sous Vide Top Sirloin with Kerrygold Garlic Butter, Air-Fryer Gold Potatoes, and Honey-Butter Roasted Carrots",
+      time: "~35 min at dinner (bag goes in early afternoon)",
+      equipment: ["Sous vide", "Cast iron or Blackstone", "Air fryer", "Oven"],
+      cost: { est: 26.60, servings: 4, note: "PLANNED: $7.99 NEW SPEND — carrots 2 lb $1.99, Hill Country Fare honey 12 oz $3.54 (about 3 tbsp used, ~$0.70; the rest stays in the pantry), Kerrygold salted butter 8 oz $4.68 (about 5 tbsp used, ~$2.35; it also covers Thursday's mash and Saturday), lemon and garlic owned. Banked at paid price ~$22.40: H-E-B top sirloin value pack 3.79 lb $18.91 (all of it goes in the bath; about 2.25 lb is dinner, the rest is lunches), H-E-B Organics gold potatoes 2 lb ~$3.49. This is the week's one meal over the $22.50 line." },
+      nutrition: { serving: "~7 oz sirloin with garlic butter, ~6 oz gold potatoes, ~1 cup honey-butter carrots", calories: 760, protein: 54, carbs: 58, fat: 34 },
       daytime: [
-        "MON ~5:15 PM (2 min): rice into the rice cooker (2 cups jasmine, water to the line)",
-        "MON ~5:30 PM: orange chicken and egg rolls in per the bags; broccoli in the air fryer for the last 8 min"
+        "SUN 11/22 (put-away): the sirloin is already frozen; leave it flat in the freezer until Monday",
+        "MON ~2:00 PM (5 min): bath to 129°F; the steak bags go in from frozen (about 3.5 hr)",
+        "MON ~5:00 PM: carrots into the 425°F oven",
+        "MON ~5:15 PM: gold potatoes into the air fryer; steaks out of the bag and dried for the sear"
       ],
-      summary: "The banked H-E-B Asian Meal Deal night: orange chicken and chicken egg rolls straight from the freezer, jasmine rice in the rice cooker, and broccoli crowns crisped in the air fryer. Nothing to thaw and nothing to prep but cutting the broccoli.",
-      links: [],
-      recipe: {
-        activeTime: "~15 min",
-        cookTime: "Rice ~30 min (rice cooker); orange chicken per the bag (oven or air fryer, ~15-18 min); egg rolls per the bag (~12-15 min); broccoli 365°F 8 min",
-        ingredients: [
-          "1 bag H-E-B orange chicken, 24 oz (banked, freezer), with its sauce packet",
-          "12 H-E-B chicken egg rolls (banked, freezer); about 8 is dinner, the rest bank again",
-          "2 cups H-E-B Organics Thai Jasmine Rice (new)",
-          "3 broccoli crowns (new), cut into florets; 1 tbsp canola oil, salt, garlic powder (owned)"
-        ],
-        steps: [
-          "~5:15 PM: rinse 2 cups rice, add water to the rice cooker's 2-cup line, and press start.",
-          "Orange chicken: follow the bag (oven or air fryer). Warm the sauce packet as directed and toss with the hot chicken right before serving.",
-          "Egg rolls: follow the bag. If the air fryer holds the chicken, bake the egg rolls on a sheet pan in the oven at the bag's temperature.",
-          "Broccoli: toss the florets with oil, salt and a pinch of garlic powder. Air fry at 365°F for 8 min, shaking once, until the edges brown.",
-          "KID CHECKPOINT: none needed. The orange sauce is sweet, not hot.",
-          "Cleanup: the sheet pan or air fryer basket, the rice cooker pot."
-        ]
-      }
-    },
-    {
-      id: "meatballsubs",
-      slot: "Dinner 2 · Wed Nov 18 — 3 adults incl. our guest + the teen + 1 kid",
-      night: "2026-11-18",
-      title: "Meatball Subs with Rao's Marinara, Provolone & Parmesan on Toasted Sub Rolls",
-      time: "~25 min",
-      equipment: ["Big skillet or saucepan with a lid", "Broiler + sheet pan"],
-      cost: { est: 24.81, servings: 5, note: "PLANNED: $21.97 NEW SPEND — Rao's Homemade Marinara 24 oz $7.90 (premium sauce; the jar is the whole sauce here), Kraft Provolone Natural Slices 8 oz $3.13, H-E-B Bakery White Submarine Rolls 4 ct x2 $4.78, Sartori Classic Parmesan wedge 5 oz $5.03 (premium pick; ~$1.00 used), H-E-B Italian Seasoning 0.75 oz $1.13 (~$0.20 used). Banked at paid price ~$7.50: about 25 of the 35 oz H-E-B Italian beef & pork meatballs (~$10.50 bag); the other ~10 oz bank again. Butter ~$0.30. Over the $22.50 line: accepted at design 11/13." },
-      nutrition: { serving: "1 sub: ~5 meatballs, ~0.33 cup marinara, 2 slices provolone, parmesan, 1 sub roll", calories: 860, protein: 40, carbs: 70, fat: 46 },
-      daytime: [
-        "SAT 11/14 (put-away): both packs of sub rolls straight into the freezer (the cook is 4 days out)",
-        "WED morning (1 min): sub rolls out of the freezer onto the counter to thaw in the bag",
-        "WED ~5:45 PM: meatballs into the sauce from frozen, ~20 min covered"
-      ],
-      summary: "Banked H-E-B Italian meatballs simmered from frozen in a jar of Rao's, piled into buttered, broiler-toasted sub rolls, and finished under the broiler with provolone and fresh-grated parmesan. About 25 minutes, mostly waiting on the sauce.",
-      swapNote: "Rao's is the premium pick because the jar IS the sauce here, with nothing doctoring it. The rolls are frozen on shop day under the bread shelf-life rule and come back soft after a few hours on the counter; the broiler crisps them.",
+      summary: "The banked 3.79 lb sirloin cooked from frozen at 129°F, seared hard and finished with Kerrygold garlic butter, with air-fryer gold potatoes and honey-butter roasted carrots (no broccoli this week). The sirloin is more than dinner needs, so the extra is lunch steak.",
+      swapNote: "129°F is the medium-rare pick from the Food Lab chart; cooking from frozen adds about an hour. The carrots replace the cheesy broccoli because the kids don't like broccoli.",
       links: [
-        { label: "This Farm Girl Cooks — Easy Meatball Subs using frozen meatballs (marinara, broiled cheese)", url: "https://www.thisfarmgirlcooks.com/wprm_print/easy-meatball-subs-using-frozen-meatballs", tag: "recipe" }
+        { label: "Serious Eats — The Food Lab's complete guide to sous vide steak (temp chart + cook-from-frozen)", url: "https://www.seriouseats.com/food-lab-complete-guide-to-sous-vide-steak", tag: "recipe" },
+        { label: "Bless This Mess — Honey Roasted Carrots (425°F, butter + honey + garlic + lemon)", url: "https://www.blessthismessplease.com/honey-roasted-carrots/", tag: "recipe" }
       ],
       recipe: {
-        activeTime: "~15 min",
-        cookTime: "Meatballs ~20 min covered in the sauce from frozen; rolls 2 min under the broiler; cheese 1-2 min under the broiler",
+        activeTime: "~35 min",
+        cookTime: "Sirloin 129°F about 3.5 hr from frozen; sear 1-2 min a side; carrots 425°F 30-35 min; potatoes air fryer 400°F ~20 min",
         ingredients: [
-          "About 25 oz H-E-B Italian beef & pork meatballs (banked, 35 oz bag), from frozen; about 5 per sub. The rest goes back in the freezer",
-          "1 jar Rao's Homemade Marinara, 24 oz (new)",
-          "1 tsp H-E-B Italian seasoning (new) + 0.5 tsp garlic powder (owned)",
-          "8 H-E-B Bakery White Submarine Rolls (new, 2 packs of 4); 5 for dinner, the spares are for the teen or go back in the freezer",
-          "1 tbsp butter (new Kerrygold), melted, + a pinch of garlic powder, for the rolls",
-          "1 pack Kraft Provolone Natural Slices, 8 oz (new): 2 slices per sub",
-          "~0.5 cup parmesan, grated off the new Sartori wedge",
-          "Optional for the adults: a pinch of crushed red pepper (owned)"
+          "3.79 lb H-E-B top sirloin steak value pack (banked, freezer), cut into 4-5 steaks before the bath; salt and pepper",
+          "5 tbsp Kerrygold salted butter (new): 2 tbsp for the sear, 3 tbsp for the garlic butter",
+          "3 cloves garlic (owned, wk6 heads), minced",
+          "2 lb H-E-B Organics gold potatoes (banked), quartered; 1 tbsp olive oil, salt, pepper, garlic powder (owned)",
+          "2 lb carrots (new), peeled, cut into sticks",
+          "3 tbsp butter + 3 tbsp Hill Country Fare honey (new), 1 clove garlic, a squeeze of lemon (owned)"
         ],
         steps: [
-          "~5:45 PM: pour the marinara into a big skillet or saucepan, add the Italian seasoning and garlic powder, and bring it to a simmer. Add the frozen meatballs, cover, and simmer on medium-low about 20 min, stirring now and then, until they're hot all the way through (165°F).",
-          "Broiler on high. Split the rolls without cutting all the way through, brush the insides with the garlic butter, and toast them on a sheet pan for about 2 min. Watch them.",
-          "Load each roll with about 5 meatballs and a spoonful of sauce. Lay 2 provolone slices over each and add parmesan.",
-          "Back under the broiler 1-2 min until the cheese melts and spots brown.",
-          "Leftover sauce on the side for dipping.",
-          "KID CHECKPOINT: red pepper goes on the adults' subs only.",
-          "Cleanup: the skillet, the sheet pan."
-        ]
-      }
-    },
-    {
-      id: "shrimppoboys",
-      slot: "Dinner 3 · Thu Nov 19 — 2 adults incl. our guest + the teen + 1 kid",
-      night: "2026-11-19",
-      title: "Shrimp Po' Boys: Air-Fryer Breaded Shrimp, Creole Remoulade Slaw, Tomato & Pickles on Baked-Fresh Demi Baguettes",
-      time: "~25 min (remoulade the night before)",
-      equipment: ["Air fryer", "Oven", "Mixing bowl"],
-      cost: { est: 34.84, servings: 4, note: "PLANNED: $29.95 NEW SPEND — H-E-B Frozen Panko Breaded Butterfly Shrimp 10 oz $6.27 (the 3rd box), Central Market Frozen French Demi Baguette 8.5 oz x4 $10.40 (one per eater, baked fresh Thursday), H-E-B Classic Coleslaw Base 14 oz $1.73, Roma tomatoes x3 ~$0.80, H-E-B Pickle Me Dilley dill chips 16 oz $2.08, Inglehoffer Original Stone Ground Mustard $3.02 (stand-in for Zatarain's Creole mustard, out of stock at #817), Crystal hot sauce 12 oz $2.94, H-E-B cayenne $2.71. Most of the condiments outlast the meal: ~$5.40 of them is the meal's share. Banked at paid price ~$12.54: 2 boxes H-E-B breaded shrimp. Owned: mayo, Worcestershire, horseradish, ketchup, garlic powder, paprika, lemon (~$1.80). Over the $22.50 line: accepted at design 11/13." },
-      nutrition: { serving: "1 demi baguette, ~7 oz breaded shrimp, ~3 tbsp remoulade, remoulade slaw on the sandwich and the side, tomato, pickles", calories: 1020, protein: 34, carbs: 108, fat: 50 },
-      daytime: [
-        "SAT 11/14 (put-away): the demi baguettes and the 3rd shrimp box straight into the freezer; coleslaw mix in the fridge, tomatoes on the counter",
-        "WED night (~10 min): make the remoulade (it's better after a night in the fridge)",
-        "THU ~5:30 PM: baguettes into the oven from frozen; shrimp into the air fryer in batches"
-      ],
-      summary: "New Orleans-style shrimp po' boys without the frying: three boxes of H-E-B panko butterfly shrimp crisp up in the air fryer while frozen demi baguettes bake fresh. Everything goes on with a homemade Creole remoulade (mayo, stone-ground mustard, Crystal, horseradish, lemon, paprika, cayenne) made the night before, plus remoulade slaw (bagged coleslaw tossed in the remoulade: crunchier than lettuce and it keeps to Thursday), tomato and dill pickles. More slaw goes on the side.",
-      swapNote: "Homemade remoulade clearly beats a jar: 10 minutes and it tastes like New Orleans. Zatarain's Creole mustard was out of stock at #817, so Inglehoffer stone-ground stands in (the recipe's own suggested sub). The baguettes bake from frozen, so the bread is same-day fresh five days after the shop.",
-      links: [
-        { label: "Coley Cooks — Creole Remoulade Sauce (doubled here)", url: "https://coleycooks.com/creole-remoulade-sauce/", tag: "recipe" },
-        { label: "Food Network (Jeff Mauro) — Shrimp Po' Boy (sandwich build; this version air-fries breaded shrimp instead)", url: "https://www.foodnetwork.com/recipes/jeff-mauro/shrimp-po-boy-with-horseradish-remoulade-recipe-2102491", tag: "recipe" }
-      ],
-      recipe: {
-        activeTime: "Wed ~10 min; Thu ~25 min",
-        cookTime: "Shrimp per the box in the air fryer (~400°F, 8-10 min a batch, from frozen); demi baguettes per the bag from frozen (oven)",
-        ingredients: [
-          "3 boxes H-E-B Frozen Panko Breaded Butterfly Shrimp, 10 oz (2 banked + 1 new), from frozen",
-          "4 Central Market Frozen French Demi Baguettes, 8.5 oz (new), baked from frozen",
-          "REMOULADE (3x the recipe, ~1.75 cups; part of it dresses the slaw): 1.5 cups mayonnaise (owned), 6 tbsp Inglehoffer stone-ground mustard (new), 2 tbsp Crystal hot sauce (new), 1.5 tbsp Worcestershire (owned), 2 tbsp prepared horseradish (owned), 3 tbsp ketchup (owned), 0.375 tsp garlic powder (owned), 1.5 tsp paprika (owned), 0.5-0.75 tsp cayenne (new), 3 tbsp lemon juice (new lemons)",
-          "1 bag H-E-B Classic Coleslaw Base, 14 oz (new): tossed with ~0.5 cup of the remoulade + a squeeze of lemon for remoulade slaw, on the sandwich and on the side",
-          "3 Roma tomatoes (new), sliced",
-          "H-E-B dill pickle chips (new)"
-        ],
-        steps: [
-          "WED night: whisk all the remoulade ingredients together, taste (more Crystal or cayenne for heat, lemon for brightness), cover, and refrigerate. It's 3x the Coley Cooks recipe, since about 0.5 cup dresses the slaw.",
-          "THU ~5:30 PM: oven on for the baguettes per the bag. They go in from frozen.",
-          "Air fry the shrimp from frozen in a single layer, in batches, per the box (about 400°F, 8-10 min, shaking once) until they're deep golden. Hold finished batches on a sheet pan in the oven.",
-          "Split the hot baguettes lengthwise. Spread remoulade on both sides, then layer remoulade slaw, tomato and pickles, and pile on the shrimp. Extra remoulade on the table.",
-          "KID CHECKPOINT: the remoulade has a little heat. Set aside the kid's remoulade (and a little plain slaw) before adding the cayenne, or use plain mayo plus ketchup.",
-          "Cleanup: the air fryer basket, the sheet pan, the bowl."
+          "MON ~2:00 PM: bath to 129°F. Salt and pepper the frozen steaks, bag them flat in a single layer (seal or water displacement), and drop them in. About 3.5 hr from frozen, and they hold another 45 min.",
+          "~5:00 PM: oven to 425°F. Toss the carrots with melted butter, honey, minced garlic and a pinch of salt; roast 30-35 min, stirring once at 15, then finish with lemon.",
+          "~5:15 PM: toss the potatoes with oil and seasoning; air fry at 400°F for ~20 min, shaking twice.",
+          "Mash the garlic into 3 tbsp softened butter with a pinch of salt for the garlic butter.",
+          "~5:35 PM: steaks out of the bag, pat very dry, and sear in a ripping hot cast iron or Blackstone with 2 tbsp butter, 1-2 min a side. Rest 3 min, then top with the garlic butter.",
+          "KID CHECKPOINT: none needed; nothing here is spicy.",
+          "Cleanup: the bag, the pan, the air fryer basket, the sheet pan."
         ]
       }
     },
     {
       id: "hotdogs",
-      slot: "Dinner 4 · Fri Nov 20 — 2 adults incl. our guest + the teen + 1 kid (weekly hot dog night)",
-      night: "2026-11-20",
+      slot: "Dinner 2 · Tue Nov 24 — 3 eaters (1 adult + the teen + 1 kid); the second adult cooks",
+      night: "2026-11-24",
       title: "Hot Dog Night: Nathan's Bun-Length Franks on Martin's Potato Long Rolls",
       time: "~15 min",
       equipment: ["Skillet, grill or air fryer"],
-      cost: { est: 10.78, servings: 4, note: "PLANNED: $10.48 NEW SPEND — Nathan's Bun Length Skinless Beef Franks 8 ct $5.73, Martin's Potato Long Rolls 8 ct $4.75. Condiments on hand ~$0.30. No sides (standing rule)." },
+      cost: { est: 9.10, servings: 3, note: "PLANNED: ~$4.80 NEW SPEND if the long-roll pack is bought (Martin's Potato Long Rolls 8 ct $4.52; drop it from the list if 3 or more rolls are left after Friday's hot dogs, and the meal is then ~$4.60). Banked at paid price ~$4.30: 6 of the 8 Nathan's bun-length franks left from the 11/14 pack ($5.73 for 8). Condiments on hand ~$0.30. No sides (standing rule)." },
       nutrition: { serving: "2 Nathan's franks on 2 Martin's long rolls with condiments", calories: 660, protein: 24, carbs: 46, fat: 40 },
-      daytime: [],
-      summary: "The weekly hot dog night: Nathan's bun-length franks on Martin's potato long rolls, with condiments from the fridge and no sides. Eight dogs and eight rolls for four.",
+      daytime: [
+        "FRI 11/20 night (1 min): count the long rolls left; if fewer than 3, the new pack on the list covers Tuesday"
+      ],
+      summary: "The weekly hot dog night on the second adult's cook night: Nathan's bun-length franks on Martin's potato long rolls, with condiments from the fridge and no sides. Six dogs and six rolls for three eaters.",
       links: [],
       recipe: {
         activeTime: "~15 min",
         cookTime: "Franks ~8 min in a skillet over medium, or air fryer 390°F 5-6 min",
         ingredients: [
-          "1 pack Nathan's Bun Length Skinless Beef Franks, 8 ct (new)",
-          "1 pack Martin's Potato Long Rolls, 8 ct (new)",
+          "6 Nathan's Bun Length Skinless Beef Franks (banked; 16 on hand before Friday's 8)",
+          "6 Martin's Potato Long Rolls (left over from the 11/14 pack, or the new 8 ct)",
           "Ketchup, yellow mustard and any other condiments on hand (owned)"
         ],
         steps: [
@@ -158,134 +86,251 @@ const WEEK_DATA = {
       }
     },
     {
-      id: "shrimpscampi",
-      slot: "Dinner 5 · Sun Nov 22 — 2 adults incl. our guest + the teen + 1 kid",
-      night: "2026-11-22",
-      title: "Sous Vide Shrimp Scampi with Linguine and Garlic Texas Toast",
-      time: "~35 min",
-      equipment: ["Sous vide", "Big pot", "Big skillet", "Oven"],
-      cost: { est: 20.98, servings: 4, note: "PLANNED: $11.53 NEW SPEND — Kerrygold salted butter 8 oz $4.91 (6 tbsp used, ~$1.84; it also covers Wednesday's rolls), H-E-B Mi Tienda Mesa Garlic 3 ct $2.50 (8 cloves, ~$0.85; organic garlic was out of stock), H-E-B Fresh Lemons 2 lb $4.12 (shared with Thursday's remoulade; ~$0.60). Banked at paid price ~$15.79: Great Catch 41-50 raw peeled shrimp 2 lb ~$12.98, H-E-B linguine 16 oz ~$1.25, 4 slices garlic Texas toast ~$1.56. Owned: white wine (1 Sutter Home mini), olive oil, crushed red pepper, parsley (~$1.90)." },
-      nutrition: { serving: "~7 oz shrimp, ~1.5 cups linguine with the garlic-butter-wine sauce, 1 slice Texas toast", calories: 860, protein: 52, carbs: 82, fat: 32 },
+      id: "chickenfajitas",
+      slot: "Dinner 3 · Wed Nov 25 — 4 incl. our guest; the second adult cooks",
+      night: "2026-11-25",
+      title: "Chicken Fajitas: Seasoned Thin-Sliced Chicken Breast, Skillet Peppers and Onion, Warm Flour Tortillas, Sour Cream",
+      time: "~25 min",
+      equipment: ["Big skillet"],
+      cost: { est: 14.00, servings: 4, note: "PLANNED: $13.10 NEW SPEND — H-E-B Natural Garlic Herb Thin Sliced Chicken Breast 1.75 lb $9.61 (the same pack that earns the free steamable green beans for Thursday), 2 green bell peppers ~$1.24 (3 ct bag $1.86, the third pepper goes to Friday), 1 onion ~$0.89 (3 lb bag $2.68), H-E-B Original Fajita Flour Tortillas 20 ct $1.37 after the clipped 75¢ coupon. Banked: Daisy sour cream ~$0.60 (on hand). Seasoning and oil owned ~$0.30." },
+      nutrition: { serving: "~5 oz cooked seasoned chicken, peppers and onion, 2 flour tortillas, 2 tbsp sour cream", calories: 640, protein: 44, carbs: 62, fat: 22 },
       daytime: [
-        "SAT 11/21 night (1 min): shrimp bag from the freezer to the fridge to thaw (or 15 min in cold water Sunday)",
-        "SUN ~5:30 PM: bath to 135°F; shrimp bagged with salt + oil, in for 20-30 min while the pasta water boils"
+        "SUN 11/22 (put-away): chicken into the fridge, in its sealed tray if it is dated past 11/25; otherwise chamber-seal it (the cook is 3 days out)",
+        "WED ~5:00 PM (10 min): slice the peppers and onion"
       ],
-      summary: "Classic shrimp scampi with the shrimp done sous vide at 135°F so every one stays snappy and tender. They hold in the bath while the linguine boils and the garlic-butter-white wine-lemon sauce comes together in the skillet. Garlic Texas toast for the sauce.",
-      swapNote: "The Simply Recipes scampi is a 1 lb recipe, so the sauce is doubled here for the 2 lb of shrimp and a full pound of linguine. Sous vide replaces the skillet step for the shrimp: they go into the sauce for 30 seconds at the end, just to coat.",
+      summary: "A 20-minute skillet night for the second adult: H-E-B Natural pre-seasoned thin-sliced chicken seared hot, then peppers and onion charred in the same pan, all piled into warm flour tortillas with sour cream. The thin-sliced pack also earns the free steamable green beans for Thursday.",
+      swapNote: "The chicken is already seasoned, so no spice mix is needed; add a squeeze of lime if there is one left from the salsa.",
       links: [
-        { label: "Simply Recipes — 15-Minute Shrimp Scampi (sauce; doubled here)", url: "https://www.simplyrecipes.com/recipes/shrimp_scampi/", tag: "recipe" },
-        { label: "Serious Eats — The Food Lab's guide to sous vide shrimp (temps and times)", url: "https://www.seriouseats.com/the-food-labs-complete-guide-to-sous-vide-shrimp", tag: "technique" }
+        { label: "The Kitchn — Easy 30-Minute Chicken Fajitas (technique; this version uses pre-seasoned chicken)", url: "https://www.thekitchn.com/chicken-fajitas-recipe-23666785", tag: "technique" }
       ],
       recipe: {
         activeTime: "~25 min",
-        cookTime: "Shrimp 135°F 20-30 min; linguine ~10 min; sauce ~5 min; Texas toast 425°F 5-7 min",
+        cookTime: "Chicken 3-4 min a side in a hot skillet, in batches; peppers and onion ~8 min",
         ingredients: [
-          "2 lb Great Catch 41-50 raw peeled deveined shrimp (banked), thawed",
-          "1 tbsp olive oil + 0.5 tsp kosher salt for the bag (owned)",
-          "1 lb H-E-B linguine (banked)",
-          "6 tbsp Kerrygold salted butter (new) + 2 tbsp olive oil (owned)",
-          "8 garlic cloves (new Mesa garlic), minced",
-          "0.5 tsp crushed red pepper (owned); adults can add more at the table",
-          "0.5 cup white wine (1 Sutter Home mini bottle, owned)",
-          "Juice of 1 lemon (new) + lemon wedges",
-          "Chopped parsley (owned), to finish",
-          "4 slices New York Bakery garlic Texas toast (banked, freezer)"
+          "1 pack H-E-B Natural Garlic Herb Seasoned Chicken Breast, Thin Sliced, ~1.75 lb (new)",
+          "2 green bell peppers (new), sliced; 1 onion (new), sliced",
+          "1 tbsp oil (owned)",
+          "8-10 H-E-B Original Fajita Flour Tortillas, from the new 20 ct pack",
+          "Daisy sour cream (on hand), plus lime or hot sauce at the table if wanted"
         ],
         steps: [
-          "SAT night: move the shrimp bag from the freezer to the fridge.",
-          "SUN ~5:30 PM: bath to 135°F. Toss the thawed shrimp with the oil and salt, bag them in a single layer, and seal (or use the water-displacement method). Into the bath for 20-30 min.",
-          "Meanwhile, bring a big pot of salted water to a boil and cook the linguine to al dente. Save 1 cup of pasta water.",
-          "Oven to 425°F; Texas toast in for 5-7 min.",
-          "SAUCE: in a big skillet over medium, melt the butter with the olive oil. Add the garlic and red pepper and cook 1 min without browning. Add the wine and simmer 2 min to reduce by half. Add the lemon juice.",
-          "Toss the drained linguine into the skillet with a splash of pasta water. Add the shrimp and their bag juices and toss 30 sec just to coat. Finish with parsley and more salt and pepper.",
-          "KID CHECKPOINT: the red pepper is mild at 0.5 tsp; leave it out of the pan and pass it at the table if the kid is sensitive.",
-          "Cleanup: the bag, the pot, the skillet, the sheet pan."
+          "Oil in a big skillet over medium-high. Sear the thin-sliced chicken in two batches, 3-4 min a side, until cooked through (165°F). Rest on a plate and slice into strips.",
+          "Same pan: peppers and onion with a pinch of salt, 6-8 min, until charred at the edges. Return the chicken for the last minute.",
+          "Warm the tortillas in a dry skillet or 30 sec in the microwave under a damp towel.",
+          "Table: chicken and veg, tortillas, sour cream.",
+          "KID CHECKPOINT: none; the seasoning is mild garlic and herb.",
+          "Cleanup: the skillet."
+        ]
+      }
+    },
+    {
+      id: "jambalaya",
+      slot: "Dinner 4 · Fri Nov 27 — 4 at home",
+      night: "2026-11-27",
+      title: "One-Pot Andouille and Shrimp Jambalaya",
+      time: "~50 min",
+      equipment: ["Dutch oven or big pot with a lid"],
+      cost: { est: 8.00, servings: 4, note: "PLANNED: $8.00 NEW SPEND — Bayou Boil House andouille 12 oz of a 36 oz pack ($9.99 on sale, ~$3.33; the other 24 oz bank as 2 sealed 12 oz bags), Great Catch easy-peel shrimp 12 oz FREE (Meal Deal with the andouille), green bell pepper ~$0.62, onion ~$0.89, celery ~$0.50 (bunch $0.97), long-grain rice about 2 cups ~$0.45 (5 lb $3.52), diced tomatoes 14.5 oz $1.08, chicken broth ~$0.65, Slap Ya Mama seasoning and garlic owned ~$0.50." },
+      nutrition: { serving: "~1.75 cups jambalaya with andouille, shrimp, rice and the trinity", calories: 620, protein: 34, carbs: 66, fat: 24 },
+      daytime: [
+        "FRI morning (1 min): the free 12 oz shrimp bag from the freezer to the fridge to thaw",
+        "FRI ~4:30 PM (10 min): chop the pepper, onion and celery; slice the andouille"
+      ],
+      summary: "Andouille and shrimp jambalaya in one pot on the Friday after Thanksgiving: the sausage browned, the trinity softened, then rice, tomatoes and broth cooked covered, with the shrimp stirred in at the end. Heat stays moderate in the pot and hot sauce goes on the table.",
+      swapNote: "Adapted from the Once Upon a Chef recipe: no chicken, and the rice cooks on the stovetop, covered on low for about 25 min, instead of in the oven.",
+      links: [
+        { label: "Once Upon a Chef — Jambalaya (adapted: no chicken, stovetop rice)", url: "https://www.onceuponachef.com/recipes/jambalaya.html", tag: "technique" }
+      ],
+      recipe: {
+        activeTime: "~30 min",
+        cookTime: "Sausage 5 min; trinity 8 min; rice covered on low ~25 min; shrimp 5-7 min at the end",
+        ingredients: [
+          "12 oz Bayou Boil House andouille (new, split from the 36 oz pack), sliced into coins",
+          "12 oz Great Catch easy-peel raw shrimp (free, new), thawed; peeled and deveined if needed",
+          "1 onion, 1 green bell pepper, 2 celery ribs (new), diced",
+          "3 cloves garlic (owned), minced",
+          "About 2 cups long-grain white rice (new, 5 lb bag), 1 can diced tomatoes 14.5 oz (new)",
+          "About 3 cups chicken broth (on hand: 1 carton), 2 tsp Slap Ya Mama Cajun seasoning, 1 bay leaf (owned)",
+          "Hot sauce at the table (owned)"
+        ],
+        steps: [
+          "FRI ~5:15 PM: brown the andouille in a Dutch oven over medium, 5 min. Remove it and leave the fat.",
+          "Add the onion, pepper and celery with a pinch of salt and cook 8 min. Add the garlic and Cajun seasoning for 1 min.",
+          "Stir in the rice, tomatoes, broth and bay leaf, return the sausage, and bring to a boil. Cover and cook on low about 25 min, until the rice is tender; add a splash of water if it dries out.",
+          "Fold the shrimp into the top, cover, and let them steam 5-7 min until pink and curled. Fluff and remove the bay leaf.",
+          "KID CHECKPOINT: the pot stays moderate, so anyone who finds it too spicy fills up on rice and picks out the sausage; hot sauce is on the table only.",
+          "Cleanup: the Dutch oven."
+        ]
+      }
+    },
+    {
+      id: "svcarnitas",
+      slot: "Dinner 5 · Sat Nov 28 — 4 incl. our guest",
+      night: "2026-11-28",
+      title: "Sous Vide Carnitas Tacos, Blackstone-Crisped, with Cranberry-Jalapeño Salsa and Sour Cream",
+      time: "~30 min at dinner (bag goes in Friday)",
+      equipment: ["Sous vide", "Blackstone or cast iron"],
+      cost: { est: 14.65, servings: 4, note: "PLANNED: $11.67 NEW SPEND — H-E-B Natural boneless pork butt 3.3 lb on sale $5.58, H-E-B Original Fajita Flour Tortillas 20 ct $2.12 (the second pack on the list), 2 jalapeños $0.32, cilantro $0.50, green onion $0.69, 2 limes $0.40, 1 onion ~$0.89, spices owned ~$0.40. Banked at paid price ~$3.14: fresh cranberries 12 oz ~$2.99, Daisy sour cream ~$0.60 shared with Wednesday, sugar ~$0.15. The pork came in slightly under the 3.5 lb need; the 3.3 lb sale butt was approved." },
+      nutrition: { serving: "3 carnitas tacos with salsa and sour cream", calories: 760, protein: 40, carbs: 62, fat: 38 },
+      daytime: [
+        "SUN 11/22 (put-away): pork butt sealed and frozen (the bag drop is Friday, 5 days out); it thaws in the bath",
+        "THU night (1 min): pork butt from the freezer to the fridge to thaw",
+        "FRI ~4:30 PM (10 min): bath to 165°F; rubbed pork butt bagged and in (about 24 hr)",
+        "SAT morning (10 min): salsa made so it can sit; cut the onion and cilantro"
+      ],
+      summary: "Pork butt cooked at 165°F for about 24 hours, shredded and crisped on the Blackstone, in warm tortillas with a cranberry-jalapeño salsa that uses up the fresh cranberries from the pie, plus sour cream. The bag goes in Friday afternoon, so Saturday is just shred, crisp and assemble.",
+      swapNote: "The salsa is built from the cranberry salsa pages: raw cranberries chopped fine with jalapeño, cilantro, green onion, lime and a little sugar, left to sit a few hours. If the salsa is dropped, jarred salsa replaces it and the cranberries are tossed.",
+      links: [
+        { label: "Serious Eats — Sous Vide Carnitas", url: "https://www.seriouseats.com/sous-vide-carnitas-recipe", tag: "recipe" },
+        { label: "Food Network Kitchen — Spicy Cranberry Salsa (adapted: + jalapeño, cilantro, green onion, lime)", url: "https://www.foodnetwork.com/recipes/food-network-kitchen/spicy-cranberry-salsa-recipe-2104187", tag: "technique" }
+      ],
+      recipe: {
+        activeTime: "~30 min",
+        cookTime: "Sous vide 165°F about 24 hr; crisp 3-4 min a side on the Blackstone",
+        ingredients: [
+          "3.3 lb H-E-B Natural boneless pork butt (new), cut into 3-4 big chunks; 1 onion, quartered",
+          "Rub (owned): 1 tbsp salt, 2 tsp cumin, 2 tsp chili powder, 1 tsp oregano, 1 tsp garlic powder, black pepper; juice of 1 lime",
+          "20 H-E-B Original Fajita Flour Tortillas (new pack), 8-12 for dinner",
+          "SALSA: 12 oz fresh cranberries (banked), 1-2 jalapeños (new), a small handful of cilantro, 2 green onions, juice of 1 lime, 2-3 tbsp sugar (owned)",
+          "Daisy sour cream (on hand)"
+        ],
+        steps: [
+          "FRI ~4:30 PM: bath to 165°F. Rub the pork, bag it with the onion, seal, and drop it in. About 24 hr.",
+          "SAT ~10 AM: pulse or chop the cranberries by knife with the jalapeño (seeds out for the kid's spoonful), cilantro and green onion; stir in lime and sugar to taste and chill.",
+          "SAT ~5:00 PM: lift the pork out, pour the juices into a bowl, and shred. Skim the fat and spoon a little juice back over the pork.",
+          "Blackstone or cast iron hot: spread the pork in a thin layer and crisp 3-4 min a side with a little fat.",
+          "Warm the tortillas; table: carnitas, salsa, sour cream.",
+          "KID CHECKPOINT: the salsa has jalapeño heat, so the kid's portion is plain pork with sour cream, and the salsa goes on the adults' tacos only.",
+          "Cleanup: the Blackstone, the bag, the bowl."
+        ]
+      }
+    },
+    {
+      id: "smashburgers",
+      slot: "Dinner 6 · Sun Nov 29 — 4 incl. our guest",
+      night: "2026-11-29",
+      title: "Smash Burgers on Martin's Potato Rolls with American Cheese, Lettuce and Pickles, with Crinkle Fries",
+      time: "~30 min",
+      equipment: ["Cast iron, Blackstone or griddle", "Air fryer or oven"],
+      cost: { est: 21.40, servings: 4, note: "PLANNED: $14.18 NEW SPEND — H-E-B 80% ground chuck value pack 1.9 lb $10.81, Martin's Potato Sandwich Rolls 8 ct, 6 of them ~$3.39 ($4.52 pack; the spares are lunches), iceberg lettuce ~$0.50 used, onion ~$0.30, pickles on hand ~$0.30 (owned). Banked at paid price ~$6.10: Kraft Deli Deluxe American slices, 12 of 16 ct ~$3.14, Hill Country Fare crinkle fries 32 oz $2.97. No tomato." },
+      nutrition: { serving: "1 double smash burger (about 4 oz beef) on a potato roll with 2 slices cheese, lettuce, pickles, plus ~1.5 cups fries", calories: 960, protein: 44, carbs: 78, fat: 52 },
+      daytime: [
+        "SUN 11/22 (put-away): the ground chuck is sealed and frozen (the cook is 7 days out)",
+        "SAT night (1 min): the chuck moves from the freezer to the fridge to thaw",
+        "SUN ~5:00 PM: portion the beef into 8 loose 3.8 oz balls and keep them cold"
+      ],
+      summary: "Classic smash burgers: 80/20 chuck pressed thin on a screaming-hot cast iron or Blackstone for a crust, American cheese melted over each, on Martin's potato rolls with lettuce and pickles (no tomato). Crinkle fries from the freezer on the side for the teen.",
+      links: [
+        { label: "Once Upon a Chef — Smash Burgers", url: "https://www.onceuponachef.com/recipes/smash-burgers.html", tag: "recipe" }
+      ],
+      recipe: {
+        activeTime: "~30 min",
+        cookTime: "Fries air fryer 400°F ~18 min; burgers about 2 min a side on a very hot surface",
+        ingredients: [
+          "1.9 lb H-E-B 80% ground chuck, tray pack (new), thawed in the fridge; salt and pepper",
+          "6-8 Martin's Potato Sandwich Rolls (new, 8 ct pack), toasted in butter",
+          "12 slices Kraft Deli Deluxe American (banked, 17 on hand)",
+          "Iceberg lettuce (new), onion (new), dill pickle chips (owned); ketchup, mustard, mayo (owned); no tomato",
+          "1 bag Hill Country Fare crinkle cut fries, 32 oz (banked)"
+        ],
+        steps: [
+          "SUN ~5:00 PM: portion the chuck into 8 loose balls (about 3.8 oz) and chill. Fries go in the air fryer at 400°F for ~18 min, shaking at 9.",
+          "Heat the cast iron or Blackstone as hot as it goes. Butter and toast the rolls cut side down, then set them aside.",
+          "Smash 2 balls at a time hard with a spatula for 10 seconds, season, and cook about 2 min until the edges are lacy and brown. Flip, add 1 slice of cheese per patty, and cook 30-45 sec more.",
+          "Double up the patties on a roll with lettuce, onion and pickles, and sauce to taste.",
+          "KID CHECKPOINT: none; every topping is optional and the kid can build their own.",
+          "Cleanup: the griddle, the fries tray."
         ]
       }
     }
   ],
   grocery: [
-    { section: "Seafood & frozen", aisle: "Frozen", items: [
-      { name: "H-E-B Frozen Panko Breaded Butterfly Shrimp, 10 oz (Thu; the 3rd box beside 2 banked)", est: 6.27, note: "$6.27 VERIFIED. Freezer" },
-      { name: "Central Market Frozen French Demi Baguette, 8.5 oz x4 (Thu po' boys; one per eater)", est: 10.40, note: "$2.60 each VERIFIED. Bake from frozen Thursday" },
-      { name: "Adult frozen lunch meals x5 (H-E-B bowls: Smoked Brisket Mac x2, Chicken Alfredo x2, Spaghetti & Meatballs x1) (weekly)", est: 15.60, note: "$3.12 each VERIFIED" },
-      { name: "H-E-B Southern Style Chicken Nuggets, 24 oz (par restock; walk 11/13: 2 bags)", est: 9.44, note: "$9.44 VERIFIED" }
+    { section: "Meat & seafood", aisle: "Meat Market", items: [
+      { name: "H-E-B Natural Boneless Pork Butt, 3.3 lb (Sat carnitas; sale; seal and FREEZE Sunday)", est: 5.58, note: "$5.58 VERIFIED, sale. Ordered 3.3 lb against a ~3.5 lb need (approved at list build); pork-butt is store-short and no banked pork exists, so the backup is a bone-in pork butt as the substitute (about 4 lb, trim after the cook)" },
+      { name: "H-E-B Natural Garlic Herb Seasoned Chicken Breast, Thin Sliced, 1.75 lb (Wed fajitas; earns the free green beans)", est: 9.61, note: "$9.61 VERIFIED. Seal at put-away if dated before 11/25" },
+      { name: "Bayou Boil House Andouille Sausage, Texas Size 36 oz (Fri 12 oz; bank 2 x 12 oz sealed)", est: 9.99, note: "$9.99 VERIFIED, sale. Clipped coupon 84073968" },
+      { name: "Great Catch Frozen Easy Peel Deveined Medium Raw Shrimp, 41-60 ct/lb, 12 oz (Fri; MEAL DEAL FREE, coupon 84073968)", est: 0, note: "MEAL DEAL FREE (coupon 84073968). Freezer" },
+      { name: "H-E-B 80% Ground Beef Chuck Value Pack, ~1.9 lb tray (Sun burgers; seal and FREEZE Sunday)", est: 10.81, note: "$10.81 VERIFIED. Tray pack, not a chub. Ground beef is store-short and none is banked, so the substitute is another 80% tray or 2 lb of fresh chuck" }
+    ]},
+    { section: "Frozen", aisle: "Frozen", items: [
+      { name: "H-E-B Organics Fresh Steamable French Green Beans, 16 oz (Sun side with the burgers; MEAL DEAL FREE, coupon 84063291)", est: 0, note: "MEAL DEAL FREE (coupon 84063291). Replaces the fresh green beans" },
+      { name: "Adult frozen lunch meals x5 (H-E-B bowls: Smoked Brisket Mac x2, Spaghetti & Meatballs x2, Chicken Alfredo x1) (weekly)", est: 14.85, note: "$2.97 each VERIFIED" },
+      { name: "H-E-B Southern Style Chicken Nuggets, 24 oz x2 (par restock)", est: 17.98, note: "$8.99 each VERIFIED" },
+      { name: "State Fair Corn Dogs, 1 box (par restock)", est: 13.62, note: "$13.62 VERIFIED" }
     ]},
     { section: "Produce", aisle: "Produce", items: [
-      { name: "Fresh Broccoli Crowns x3, avg 0.6 lb each (Mon)", est: 4.10, note: "$1.24 each listed VERIFIED; by weight, ~10% over" },
-      { name: "H-E-B Classic Coleslaw Base, 14 oz (Thu remoulade slaw: topping + side)", est: 1.73, note: "$1.73 VERIFIED. Swapped for shredded lettuce 11/13: cabbage holds to Thursday" },
-      { name: "Fresh Roma Tomatoes x3 (Thu)", est: 0.80, note: "$0.23 each listed VERIFIED; by weight. Counter, not fridge" },
-      { name: "H-E-B Mi Tienda Fresh Mexican Mesa Garlic, 3 ct (Sun scampi)", est: 2.50, note: "VERIFIED. Swapped in: Fresh Organic Garlic 3 ct was out of stock" },
-      { name: "H-E-B Fresh Lemons, 2 lb bag (Thu remoulade + Sun scampi)", est: 4.12, note: "$4.12 VERIFIED. The 1 on hand expires 11/17" },
-      { name: "Fresh Cucumbers x3 (lunch; par restock, walk 11/13: 0)", est: 1.59, note: "$0.53 each VERIFIED" }
+      { name: "Carrots, 2 lb bag (Mon roasted carrots)", est: 1.99, note: "$1.99 VERIFIED" },
+      { name: "Yellow Onions, 3 lb bag (Wed, Thu, Fri, Sat, Sun)", est: 2.68, note: "$2.68 VERIFIED. Estimated by weight, not by the each price" },
+      { name: "Green Bell Peppers, 3 ct (Wed x2, Fri x1)", est: 1.86, note: "$1.86 VERIFIED" },
+      { name: "Celery (Fri)", est: 0.97, note: "$0.97 VERIFIED" },
+      { name: "Jalapeño Peppers x2 (Sat salsa)", est: 0.32, note: "$0.16 each VERIFIED" },
+      { name: "Cilantro (Sat salsa)", est: 0.50, note: "$0.50 VERIFIED" },
+      { name: "Green Onions (Sat salsa)", est: 0.69, note: "$0.69 VERIFIED" },
+      { name: "Limes x2 (Sat carnitas + salsa)", est: 0.40, note: "$0.20 each VERIFIED" },
+      { name: "Iceberg Lettuce (Sun burgers)", est: 1.97, note: "$1.97 VERIFIED" },
+      { name: "Fresh Cucumbers x3 (lunch; par restock)", est: 1.50, note: "$0.50 each VERIFIED" }
     ]},
     { section: "Bakery & bread", aisle: "Bread aisle", items: [
-      { name: "H-E-B Bakery White Submarine Rolls, 4 ct x2 (Wed subs; FREEZE Saturday)", est: 4.78, note: "$2.39 each VERIFIED. 5 eaters + spares; freeze on shop day (shelf-life rule)" },
-      { name: "Martin's Potato Long Rolls, 8 ct (Fri hot dogs)", est: 4.75, note: "$4.75 VERIFIED" }
-    ]},
-    { section: "Meat & deli", aisle: "Meat Market", items: [
-      { name: "Nathan's Bun Length Skinless Beef Franks, 8 ct (Fri)", est: 5.73, note: "$5.73 VERIFIED. Nathan's $1 off coupon is for the 12 oz pack, not this one" },
-      { name: "H-E-B Mesquite-Smoked Turkey Breast Lunch Meat, 9 oz (par restock; turkey only)", est: 4.49, note: "$4.49 VERIFIED. Swapped from the turkey-ham combo 16 oz" }
+      { name: "Martin's Potato Long Rolls, 8 ct (Tue hot dogs; drop from the list if 3 or more are left after Friday's dogs)", est: 4.52, note: "$4.52 VERIFIED. Never short the buns" },
+      { name: "Martin's Potato Sandwich Rolls, 8 ct (Sun burgers)", est: 4.52, note: "$4.52 VERIFIED" },
+      { name: "H-E-B Original Fajita Flour Tortillas, 20 ct x2 (Wed fajitas, Sat carnitas)", est: 3.49, note: "$2.12 each VERIFIED; the clipped 75¢ coupon (84067514) covers one pack, netted" }
     ]},
     { section: "Dairy", aisle: "Dairy / back wall", items: [
-      { name: "H-E-B Whole Milk, 1/2 gal (weekly)", est: 2.04, note: "VERIFIED on the list" },
-      { name: "Kraft Provolone Natural Slices, 8 oz (Wed)", est: 3.13, note: "$3.13 VERIFIED" },
-      { name: "Sartori Classic Parmesan Cheese Wedge, 5 oz (Wed; premium pick)", est: 5.03, note: "$5.03 VERIFIED. Replaces the partly used wedge" },
-      { name: "Kerrygold Grass-Fed Pure Irish Salted Butter, 8 oz (Sun scampi + Wed rolls)", est: 4.91, note: "$4.91 VERIFIED. About 1 tbsp left on hand" },
-      { name: "Daisy Small Curd 4% Cottage Cheese, 24 oz (adult snack)", est: 5.48, note: "$5.22 in-store on the list, x1.05 curbside" }
+      { name: "H-E-B Whole Milk, 1/2 gal (weekly)", est: 1.94, note: "VERIFIED" },
+      { name: "Daisy Small Curd 4% Cottage Cheese, 24 oz (adult snack)", est: 4.97, note: "$4.97 VERIFIED" },
+      { name: "Shredded cheese x2 (par restock)", est: 5.96, note: "$2.98 each VERIFIED" },
+      { name: "Kerrygold Grass-Fed Pure Irish Salted Butter, 8 oz (Mon garlic butter)", est: 4.68, note: "$4.68 VERIFIED" },
     ]},
     { section: "Pantry & condiments", aisle: "Center store", items: [
-      { name: "H-E-B Organics Thai Jasmine Rice, 2 lb (Mon)", est: 4.17, note: "$4.17 VERIFIED" },
-      { name: "Rao's Homemade Marinara Sauce, 24 oz (Wed; premium sauce)", est: 7.90, note: "$7.90 VERIFIED. The jar is the whole sauce, so the premium pick" },
-      { name: "H-E-B Italian Seasoning, 0.75 oz (Wed; new staple)", est: 1.13, note: "$1.13 VERIFIED" },
-      { name: "Inglehoffer Original Stone Ground Mustard, 10 oz (Thu remoulade)", est: 3.02, note: "$3.02 VERIFIED. Zatarain's Creole mustard was out of stock at #817; stone-ground is the recipe's sub" },
-      { name: "Crystal Louisiana's Pure Hot Sauce, 12 oz (Thu remoulade)", est: 2.94, note: "$2.94 VERIFIED" },
-      { name: "H-E-B Cayenne Pepper, 1.8 oz (Thu remoulade; new staple)", est: 2.71, note: "$2.71 VERIFIED" },
-      { name: "H-E-B Pickle Me Dilley Hamburger Dill Pickle Chips, 16 oz (Thu)", est: 2.08, note: "$2.08 VERIFIED" }
+      { name: "Hill Country Fare Honey, 12 oz (Mon carrots)", est: 3.54, note: "$3.54 VERIFIED" },
+      { name: "Long-grain white rice, 5 lb (Fri jambalaya)", est: 3.52, note: "$3.52 VERIFIED. 5 lb was the cheaper per lb (staple-size rule)" },
+      { name: "H-E-B Diced Tomatoes, 14.5 oz (Fri jambalaya)", est: 1.08, note: "$1.08 VERIFIED" }
     ]},
     { section: "Snacks & paper", aisle: "Chips; cookies; bags", items: [
-      { name: "Kids' salty: Doritos Nacho Cheese 9.25 oz", est: 4.17, note: "$4.17 VERIFIED. 2 for $7 is clipped but needs a 2nd bag, so not counted" },
-      { name: "Kids' salty: Cheetos Puffs 8 oz", est: 4.17, note: "$4.17 VERIFIED" },
-      { name: "Kids' salty: Pirate's Booty Aged White Cheddar, 10 oz", est: 7.33, note: "$7.33 VERIFIED" },
-      { name: "Kids' sweet: OREO Family Size", est: 5.22, note: "$5.22 VERIFIED" },
-      { name: "Kids' sweet: Chips Ahoy! Original Family Size", est: 5.22, note: "$5.22 VERIFIED" },
-      { name: "Kids' sweet: Keebler Fudge Stripes 11.5 oz", est: 3.80, note: "$3.80 VERIFIED" },
-      { name: "Ziploc Snack Bags, 108 ct (par restock)", est: 4.70, note: "$4.70 VERIFIED" },
-      { name: "Cheetos Cheddar Jalapeño 8.5 oz (adult snack)", est: 3.91, note: "$3.72 in-store on the list, x1.05 curbside" }
+      { name: "Cheetos Cheddar Jalapeño (adult snack)", est: 3.97, note: "$3.97 VERIFIED" },
+      { name: "Kids' salty: Doritos Nacho Cheese", est: 3.97, note: "$3.97 VERIFIED" },
+      { name: "Kids' salty: Doritos Spicy", est: 3.97, note: "$3.97 VERIFIED" },
+      { name: "Kids' salty: Cheetos Puffs", est: 3.97, note: "$3.97 VERIFIED. Pirate's Booty dropped: only the party size was listed" },
+      { name: "Kids' sweet: OREO Family Size", est: 4.97, note: "$4.97 VERIFIED" },
+      { name: "Kids' sweet: Chips Ahoy! Original Family Size", est: 4.97, note: "$4.97 VERIFIED" },
+      { name: "Kids' sweet: Keebler Fudge Stripes", est: 3.62, note: "$3.62 VERIFIED. Swapping it for another Nabisco item would catch the $3 off $10 coupon (84054828), which Oreo + Chips Ahoy miss by 6¢" },
+      { name: "Ziploc Snack Bags (par restock)", est: 4.48, note: "$4.48 VERIFIED" }
     ]},
-    { section: "Beverages & water", aisle: "Aisle 24; Aisle 11", items: [
-      { name: "Aldecoa Intense Nespresso OriginalLine capsules, 10 ct x3 (par restock; iced lattes)", est: 17.25, note: "$5.48 each in-store on the list, x1.05 curbside" },
-      { name: "Hill Country Fare Purified Drinking Water, 40 pk (par restock)", est: 5.74, note: "$5.74 VERIFIED" }
+    { section: "Beverages", aisle: "Aisle 24", items: [
+      { name: "H-E-B Zero Cola 12 pk x4 (48 cans; par restock)", est: 20.00, note: "$5.00 each VERIFIED. The clipped 3-for-$12 coupon (84063523) would save $3, but the SKU isn't confirmed, so it isn't netted: coupon may not apply" }
     ]}
   ],
-  groceryNote: "PLANNED: ~$182 est before tax (36 lines; heb.com list 52 units). Counts done (walk 11/13): nuggets and 3 cucumbers added; Coffee mate, French bread pizzas, shredded cheese and distilled water are above par. Dinners new spend ~$82.20 (Mon $8.27, Wed $21.97, Thu $29.95, Fri $10.48, Sun $11.53); the freezer covers ~$31 of this week's dinners at paid price. Weekly standing buys: adult frozen meals, milk, 3 salty + 3 sweet kid snacks, cottage cheese, Cheddar Jalapeno Cheetos. Par restocks: water, turkey lunch meat, Ziplocs, Nespresso, nuggets, cucumbers. Coupons: 940 heb.com coupons scanned 11/13; nothing unclipped applies. Out-of-stock swaps: Mesa garlic for organic, Inglehoffer stone-ground for Zatarain's Creole mustard.",
+  groceryNote: "PLANNED: ~$197 est before tax (about 56 lines; the heb.com list page shows $211.90 in-store because it prices the 3 free Meal Deal items at full and nets no coupons). Dinners new spend ~$60 (Mon $7.99, Tue $4.80, Wed $13.10, Thu eating out, Fri $8.00, Sat $11.67, Sun $14.18); the freezer and pantry cover ~$41 of this week's dinners at paid price. Weekly standing buys: adult frozen meals, milk, 3 salty + 3 sweet kid snacks, cottage cheese, Cheddar Jalapeño Cheetos. Par restocks: nuggets, cola, corn dogs, cucumbers, shredded cheese, Ziplocs. Coupons clipped: 84073968, 84052957, 84063291, 84067514, 84063523. Not netted: 84057476 ($3 off $15 baking, not reachable), 84054828 ($3 off $10 Nabisco, 6¢ short). Out-of-stock swap: Land O Lakes cream for Hiland.",
   // Read-only "On Hand" snapshot for the public page. Sanitized: no staples ledger, no names.
   bank: [
+    {"name": "Frozen lunch meals — assorted single-serve", "qty": "not counted since restock 2026-11-14", "location": "freezer", "useBy": "2026-11-21", "note": "banked (not planned this week)"},
+    {"name": "Potatoes, gold — H-E-B Organics, 2 lb bag", "qty": "1 bag", "location": "pantry", "useBy": "2026-11-27", "note": "MON svsirloin: Mon sirloin, all 2 lb"},
+    {"name": "Cranberries, fresh — H-E-B, 12 oz", "qty": "1 bag", "location": "fridge", "useBy": "2026-11-29", "note": "SAT svcarnitas: Sat cranberry-jalapeno salsa, whole bag"},
+    {"name": "Daisy Squeeze Sour Cream, 14 oz (new bottle) - Mon fajitas", "qty": "1 bottle", "location": "fridge", "useBy": "2026-11-29", "note": "WED chickenfajitas: Wed fajitas, as needed; SAT svcarnitas: Sat carnitas, as needed"},
+    {"name": "Garlic, fresh — heads", "qty": "2 head", "location": "pantry", "useBy": "2026-11-29", "note": "MON svsirloin: Mon sirloin, 4 cloves"},
+    {"name": "American cheese slices — Kraft Deli Deluxe, 16 ct", "qty": "17 slice", "location": "fridge", "useBy": "2026-12-03", "note": "SUN smashburgers: Sun smash burgers, 12 slices"},
+    {"name": "Beef franks — Nathan's Bun Length skinless, 8 ct ($5.73)", "qty": "16 frank", "location": "fridge", "useBy": "2026-12-05", "note": "TUE hotdogs: Tue hot dogs, 6 franks"},
     {"name": "Bread, honey wheat, banked — Nature's Own, 20 oz", "qty": "1 loaf", "location": "freezer", "useBy": "2026-12-17", "note": "banked (not planned this week)"},
-    {"name": "Parmesan wedge — Sartori Classic, 5 oz", "qty": "1 wedge", "location": "fridge", "useBy": "2026-12-17", "note": "WED meatballsubs: Wed subs, finish the old wedge first"},
     {"name": "Chicken breast, banked — 1 bag from a 6 lb value pack", "qty": "1 bag", "location": "freezer", "useBy": "2026-12-30", "note": "banked (not planned this week)"},
     {"name": "Corn ice cream — Lotte Oksusu", "qty": "3 each", "location": "freezer", "useBy": "2027-01-04", "note": "banked (not planned this week)"},
     {"name": "Chicken breast, bone-in split, banked — Hill Country Fare, ~1.6 lb", "qty": "1 half", "location": "freezer", "useBy": "2027-01-17", "note": "banked (not planned this week)"},
-    {"name": "Garlic Texas toast — New York Bakery, 8 ct", "qty": "4 slice", "location": "freezer", "useBy": "2027-02-01", "note": "SUN shrimpscampi: Sun scampi, 4 slices"},
+    {"name": "Demi baguette — Central Market frozen, 8.5 oz x4 ($10.40)", "qty": "4 baguette", "location": "freezer", "useBy": "2027-02-01", "note": "banked (not planned this week)"},
+    {"name": "Garlic Texas toast — New York Bakery, 8 ct", "qty": "4 slice", "location": "freezer", "useBy": "2027-02-01", "note": "banked (not planned this week)"},
     {"name": "Tater tots — Ore-Ida, 32 oz", "qty": "0.25 bag", "location": "freezer", "useBy": "2027-02-01", "note": "banked (not planned this week)"},
     {"name": "Whipped topping — Cool Whip Extra Creamy, 8 oz", "qty": "1 tub", "location": "freezer", "useBy": "2027-02-01", "note": "banked (not planned this week)"},
-    {"name": "Shrimp, breaded — H-E-B, 10-14 oz box", "qty": "2 box (10-14 oz)", "location": "freezer", "useBy": "2027-02-02", "note": "THU shrimppoboys: Thu po' boys, both boxes"},
-    {"name": "Top sirloin steak — H-E-B value pack", "qty": "3.79 lb", "location": "freezer", "useBy": "2027-02-08", "note": "banked (not planned this week)"},
-    {"name": "Chicken nuggets — H-E-B Southern style, 24 oz", "qty": "2 bag", "location": "freezer", "useBy": "2027-02-16", "note": "banked (not planned this week)"},
-    {"name": "Corn dogs — State Fair, 22 ct", "qty": "15 corn dog", "location": "freezer", "useBy": "2027-02-16", "note": "banked (not planned this week)"},
-    {"name": "Frozen lunch meals — assorted single-serve", "qty": "5 meal", "location": "freezer", "useBy": "2027-03-06", "note": "banked (not planned this week)"},
-    {"name": "French fries, crinkle cut — Hill Country Fare, 32 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-03-20", "note": "banked (not planned this week)"},
-    {"name": "Horseradish, prepared — Silver Spring, 5 oz", "qty": "1 jar", "location": "fridge", "useBy": "2027-03-20", "note": "THU shrimppoboys: Thu remoulade, 4 tsp"},
+    {"name": "Shrimp, breaded — H-E-B, 10-14 oz box", "qty": "2 box (10-14 oz)", "location": "freezer", "useBy": "2027-02-02", "note": "banked (not planned this week)"},
+    {"name": "Top sirloin steak — H-E-B value pack", "qty": "3.79 lb", "location": "freezer", "useBy": "2027-02-08", "note": "MON svsirloin: Mon sous vide sirloin, all 3.79 lb (about 2.25 lb dinner, rest lunch)"},
+    {"name": "Chicken nuggets — H-E-B Southern style, 24 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-02-16", "note": "banked (not planned this week)"},
+    {"name": "Corn dogs — State Fair, 22 ct", "qty": "7 corn dog", "location": "freezer", "useBy": "2027-02-16", "note": "banked (not planned this week)"},
+    {"name": "French fries, crinkle cut — Hill Country Fare, 32 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-03-20", "note": "SUN smashburgers: Sun smash burgers, whole bag"},
     {"name": "Breakfast potatoes, diced — H-E-B Southern style, 32 oz", "qty": "0.5 bag (32 oz)", "location": "freezer", "useBy": "2027-03-27", "note": "banked (not planned this week)"},
-    {"name": "Meatballs, Italian beef & pork — H-E-B, 35 oz bag", "qty": "1 bag", "location": "freezer", "useBy": "2027-04-17", "note": "WED meatballsubs: Wed meatball subs, ~25 of 35 oz"},
+    {"name": "Meatballs, Italian beef & pork — H-E-B, 35 oz bag", "qty": "0 bag", "location": "freezer", "useBy": "2027-04-17", "note": "banked (not planned this week)"},
+    {"name": "Breaded butterfly shrimp — H-E-B panko, 10 oz ($6.27)", "qty": "1 box", "location": "freezer", "useBy": "2027-05-01", "note": "banked (not planned this week)"},
     {"name": "Broccoli in cheese sauce — H-E-B steamable, 12 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-05-01", "note": "banked (not planned this week)"},
-    {"name": "Egg rolls, chicken — H-E-B, 12 ct", "qty": "12 roll", "location": "freezer", "useBy": "2027-05-01", "note": "MON orangechicken: Mon egg rolls, ~8 of 12"},
-    {"name": "Orange chicken — H-E-B frozen, 24 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-05-01", "note": "MON orangechicken: Mon orange chicken, whole bag"},
-    {"name": "Shrimp, raw peeled 41-50 ct — Great Catch, 2 lb bag", "qty": "2 lb", "location": "freezer", "useBy": "2027-05-01", "note": "SUN shrimpscampi: Sun scampi, all 2 lb"},
-    {"name": "Turkey breast roast — Butterball boneless, 3 lb", "qty": "2 roast", "location": "freezer", "useBy": "2027-05-01", "note": "banked (not planned this week)"},
+    {"name": "Egg rolls, chicken — H-E-B, 12 ct", "qty": "4 roll", "location": "freezer", "useBy": "2027-05-01", "note": "banked (not planned this week)"},
+    {"name": "Shrimp, raw peeled 41-50 ct — Great Catch, 2 lb bag", "qty": "2 lb", "location": "freezer", "useBy": "2027-05-01", "note": "banked (not planned this week)"},
     {"name": "French bread pizzas — kids' pick", "qty": "3 pizza", "location": "freezer", "useBy": "2027-05-06", "note": "banked (not planned this week)"},
-    {"name": "White wine, cooking — Sutter Home Sauvignon Blanc, 187 mL", "qty": "4 bottle", "location": "pantry", "useBy": "2027-11-01", "note": "SUN shrimpscampi: Sun scampi, 1 mini bottle"},
-    {"name": "Worcestershire sauce — Lea & Perrins, 10 oz", "qty": "1 bottle", "location": "pantry", "useBy": "2028-05-01", "note": "THU shrimppoboys: Thu remoulade, 1 tbsp"},
-    {"name": "Linguine — H-E-B, 16 oz", "qty": "1 box", "location": "pantry", "useBy": "2028-11-01", "note": "SUN shrimpscampi: Sun scampi, 1 lb box"}
+    {"name": "Cajun seasoning — Slap Ya Mama, 8 oz", "qty": "1 bottle", "location": "spices", "useBy": "2027-09-06", "note": "FRI jambalaya: Fri jambalaya, 2 tsp"},
+    {"name": "Butter, salted — Kerrygold", "qty": "1 each", "location": "fridge", "useBy": "", "note": "MON svsirloin: Mon sirloin garlic butter + sear, 5 tbsp"}
   ]
 };
