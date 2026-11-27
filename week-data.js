@@ -235,7 +235,6 @@ const WEEK_DATA = {
     ]},
     { section: "Dairy & deli", aisle: "Dairy / deli", items: [
       { name: "H-E-B Low Moisture Whole Mozzarella Shredded, 8 oz (Wed)", est: 0, note: "COMBO FREE (coupon 84064243)" },
-      { name: "H-E-B Whole Milk, 1/2 gal (weekly)", est: 2.14, note: "$2.14 VERIFIED" },
       { name: "Daisy Small Curd 4% Cottage Cheese, 24 oz (weekly)", est: 5.22, note: "$5.22 VERIFIED" },
       { name: "H-E-B Mesquite-Smoked Turkey Breast & Ham Lunch Meat, Combo Pack 16 oz (par restock)", est: 8.39, note: "$8.39 VERIFIED" }
     ]},
@@ -262,7 +261,7 @@ const WEEK_DATA = {
       { name: "H-E-B Baby Distilled Water, 1 gal (CPAP; par restock)", est: 1.34, note: "$1.34 VERIFIED" }
     ]}
   ],
-  groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$64; the freezer and pantry cover ~$44 of this week's dinners at paid price. Weekly standing buys: adult frozen meals, milk, 2 salty + 2 sweet per kid, cottage cheese, Cheddar Jalapeño Cheetos. Par restocks: water, nuggets, cola, cucumbers, CPAP water, Duke's, French bread pizza, lunch meat. Banked buys: 2 lb jumbo shrimp (ad), half the meatballs, half a jar of Hunt's, free linguine. Coupons clipped: 84061549, 84064135, 84053095, 84054828, 84049925, 84067512.",
+  groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$64; the freezer and pantry cover ~$44 of this week's dinners at paid price. Weekly standing buys: adult frozen meals (milk skipped this week), 2 salty + 2 sweet per kid, cottage cheese, Cheddar Jalapeño Cheetos. Par restocks: water, nuggets, cola, cucumbers, CPAP water, Duke's, French bread pizza, lunch meat. Banked buys: 2 lb jumbo shrimp (ad), half the meatballs, half a jar of Hunt's, free linguine. Coupons clipped: 84061549, 84064135, 84053095, 84054828, 84049925, 84067512.",
   bank: [
     {"name": "Frozen lunch meals — assorted single-serve", "qty": "5 meal", "location": "freezer", "useBy": "2026-11-29", "note": "banked (not planned this week)"},
     {"name": "Garlic — H-E-B Mi Tienda Mesa, 3 ct ($2.50)", "qty": "3 head", "location": "pantry", "useBy": "2026-12-10", "note": "THU svsirloin: Thu garlic butter, 3 cloves; Sat beans, 1 clove"},
