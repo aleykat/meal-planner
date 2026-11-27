@@ -3,7 +3,7 @@
 // Mon Meal Simple chicken pot pie for the adults (kids from the freezer), Tue no cook, Wed tortellini + meatball bake,
 // Thu sous vide sirloin (banked), Fri smothered chicken (banked breast) with Meal Simple baked potato soup, Sat sous vide baby back ribs + bacon brown-sugar beans.
 // Ad cycle 11/27-12/1 (ads/ad-2026-11-27.json). Meal Deal 84061549 (pot pie + baked potato soup) puts 3 free items on the list as $0 lines.
-// Combo Locos: meatballs -> free tortellini (84064135); 2 Hunt's -> free linguine (84053095, banked for next week).
+// Combo Locos: meatballs -> free tortellini (84064135); Hunt's combo (84053095) dropped 11/27 for Rao's marinara; Midtown bronze-cut linguine banks for next week.
 // Prices VERIFIED 11/27 from heb.com search (curbside prices). One meal is over the $22.50 line (Thu sirloin, banked at paid price).
 const WEEK_DATA = {
   week: "2026-11-30",
@@ -50,12 +50,12 @@ const WEEK_DATA = {
       title: "Baked Cheese Tortellini and Meatballs with Mozzarella and Parmesan, plus Bacon Caesar Salad",
       time: "~45 min (15 hands-on)",
       equipment: ["Oven", "9x13 baking dish", "Pot"],
-      cost: { est: 15.64, servings: 5, note: "PLANNED: $20.69 NEW SPEND — H-E-B Italian meatballs 35 oz $9.44 (half used, ~$4.72; the rest banks), cheese tortellini 19 oz FREE (Combo 84064135), Hunt's Traditional 24 oz x2 $3.86 (1.5 jars, ~$2.90; the free linguine banks), mozzarella 8 oz FREE (Combo 84064243, with Saturday's diced bacon), Italian seasoning $1.13 (~$0.25 used), Bacon Caesar kits x2 $6.26 (sale). Banked at paid price ~$1.51: about 1.5 oz of the wk16 parmesan wedge." },
+      cost: { est: 22.87, servings: 5, note: "PLANNED: $28.09 NEW SPEND — H-E-B Italian meatballs 35 oz $9.44 (half used, ~$4.72; the rest banks), cheese tortellini 19 oz FREE (Combo 84064135), Rao's Homemade Marinara 40 oz $11.26 (about 36 oz used, ~$10.13), mozzarella 8 oz FREE (Combo 84064243, with Saturday's diced bacon), Italian seasoning $1.13 (~$0.25 used), Bacon Caesar kits x2 $6.26 (sale). Banked at paid price ~$1.51: about 1.5 oz of the wk16 parmesan wedge." },
       nutrition: { serving: "about 1.5 cups tortellini bake with 4 meatballs + 1.5 cups Caesar", calories: 860, protein: 40, carbs: 72, fat: 44 },
       daytime: [
         "WED ~5:30 PM: start the bake (it goes in frozen-to-oven; nothing to thaw)"
       ],
-      summary: "A dump-and-bake: frozen cheese tortellini (parboiled 2 min) and half the bag of Italian meatballs in Hunt's sauce, under mozzarella and parmesan, with two Bacon Caesar kits on the side.",
+      summary: "A dump-and-bake: frozen cheese tortellini (parboiled 2 min) and half the bag of Italian meatballs in Rao's marinara, under mozzarella and parmesan, with two Bacon Caesar kits on the side.",
       swapNote: "Adapted from the Buitoni bake (refrigerated tortellini, 12 oz meatballs, 4 servings) for frozen tortellini, about 17 oz frozen meatballs and 5 eaters: parboil the tortellini, thaw the meatballs in the microwave, and bake longer covered.",
       links: [
         { label: "Buitoni — Tortellini and Meatball Bake (375°F, covered then uncovered)", url: "https://buitoni.com/recipes/tortellini-and-meatball-bake/", tag: "recipe" }
@@ -66,7 +66,7 @@ const WEEK_DATA = {
         ingredients: [
           "1 bag H-E-B Frozen Cheese Tortellini, 19 oz (COMBO FREE)",
           "About 17 oz (half the 35 oz bag) H-E-B Italian-style meatballs (new), frozen",
-          "1.5 jars Hunt's Premium Traditional Pasta Sauce, 24 oz (new; the rest banks)",
+          "About 36 oz Rao's Homemade Marinara (most of the 40 oz jar, new)",
           "2 cups shredded mozzarella (one 8 oz bag, new)",
           "0.5 cup grated parmesan (wk16 wedge, owned)",
           "1 tsp Italian seasoning (new)",
@@ -239,8 +239,8 @@ const WEEK_DATA = {
       { name: "H-E-B Mesquite-Smoked Turkey Breast & Ham Lunch Meat, Combo Pack 16 oz (par restock)", est: 8.39, note: "$8.39 VERIFIED" }
     ]},
     { section: "Pantry & condiments", aisle: "Center store", items: [
-      { name: "Hunt's Premium Traditional Pasta Sauce, 24 oz x2 (Wed 1.5 jars; bank the rest)", est: 3.86, note: "$1.93 each VERIFIED. Combo Loco 84053095 anchor" },
-      { name: "H-E-B Linguine Pasta Noodles, 16 oz (BANK for next week's chicken pasta)", est: 0, note: "COMBO FREE (coupon 84053095)" },
+      { name: "Rao's Homemade Marinara Sauce, 40 oz (Wed bake, about 36 oz; premium pick)", est: 11.26, note: "$11.26 VERIFIED. Premium-staples rule: sauces sort by quality first. Replaces 2 Hunt's ($3.86) + the free-linguine combo, which only saved $1.18 (decided 11/27)" },
+      { name: "Midtown by H-E-B Bronze Cut Linguine, 16 oz (BANK for next week's chicken pasta)", est: 2.25, note: "$2.25 VERIFIED. Bronze-cut upgrade over the plain H-E-B linguine; Midtown chosen over Rao's ($3.28)" },
       { name: "H-E-B Italian Seasoning, 0.75 oz (Wed)", est: 1.13, note: "$1.13 VERIFIED. The 2.25 oz is only 14% cheaper per oz, so the small one" },
       { name: "H-E-B Brown Sugar, 2 lb (Sat beans)", est: 2.31, note: "$2.31 VERIFIED" },
       { name: "H-E-B Yellow Mustard, 14 oz (Sat beans)", est: 1.76, note: "$1.76 VERIFIED. The 20 oz is 23% cheaper per oz, under the 25% rule" },
@@ -261,7 +261,7 @@ const WEEK_DATA = {
       { name: "H-E-B Baby Distilled Water, 1 gal (CPAP; par restock)", est: 1.34, note: "$1.34 VERIFIED" }
     ]}
   ],
-  groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$64; the freezer and pantry cover ~$44 of this week's dinners at paid price. Weekly standing buys: adult frozen meals (milk skipped this week), 2 salty + 2 sweet per kid, cottage cheese, Cheddar Jalapeño Cheetos. Par restocks: water, nuggets, cola, cucumbers, CPAP water, Duke's, French bread pizza, lunch meat. Banked buys: 2 lb jumbo shrimp (ad), half the meatballs, half a jar of Hunt's, free linguine. Coupons clipped: 84061549, 84064135, 84053095, 84054828, 84049925, 84067512.",
+  groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$70; the freezer and pantry cover ~$33 of this week's dinners at paid price. Weekly standing buys: adult frozen meals (milk skipped this week), 2 salty + 2 sweet per kid, cottage cheese, Cheddar Jalapeño Cheetos. Par restocks: water, nuggets, cola, cucumbers, CPAP water, Duke's, French bread pizza, lunch meat. Banked buys: 2 lb jumbo shrimp (ad), half the meatballs, Midtown bronze-cut linguine. Coupons clipped: 84061549, 84064135, 84064243, 84054828, 84049925, 84067512 (84053095 clipped but no longer used).",
   bank: [
     {"name": "Frozen lunch meals — assorted single-serve", "qty": "5 meal", "location": "freezer", "useBy": "2026-11-29", "note": "banked (not planned this week)"},
     {"name": "Garlic — H-E-B Mi Tienda Mesa, 3 ct ($2.50)", "qty": "3 head", "location": "pantry", "useBy": "2026-12-10", "note": "THU svsirloin: Thu garlic butter, 3 cloves; Sat beans, 1 clove"},
