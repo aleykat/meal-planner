@@ -1,15 +1,15 @@
 // Week of 2026-11-30 — generated 2026-11-27 (Fri) for a Sunday Nov 29 curbside shop, H-E-B Irving #817.
 // Four cooked dinners + a Meal Simple night + the Tuesday no-cook night (agreed at design 11/27):
-// Mon Meal Simple chicken pot pie for the adults (kids from the freezer), Tue no cook, Wed tortellini + meatball bake,
+// Mon Meal Simple chicken pot pie for the adults (kids from the freezer), Tue no cook, Wed ravioli + meatball bake,
 // Thu sous vide sirloin (banked), Fri smothered chicken (banked breast) with Meal Simple baked potato soup, Sat sous vide baby back ribs + bacon brown-sugar beans.
 // Ad cycle 11/27-12/1 (ads/ad-2026-11-27.json). Meal Deal 84061549 (pot pie + baked potato soup) puts 3 free items on the list as $0 lines.
 // Combo Locos: meatballs -> free tortellini (84064135); Hunt's combo (84053095) dropped 11/27 for Rao's marinara; Midtown bronze-cut linguine banks for next week.
 // Prices VERIFIED 11/27 from heb.com search (curbside prices). One meal is over the $22.50 line (Thu sirloin, banked at paid price).
 const WEEK_DATA = {
   week: "2026-11-30",
-  title: "Week of Nov 30 — Pot Pie Night, Tortellini & Meatball Bake, Sous Vide Sirloin, Smothered Chicken, and Sous Vide Baby Back Ribs",
+  title: "Week of Nov 30 — Pot Pie Night, Ravioli & Meatball Bake, Sous Vide Sirloin, Smothered Chicken, and Sous Vide Baby Back Ribs",
   store: "H-E-B Irving #817 · curbside Sunday Nov 29",
-  adNote: "Ad through Tue 12/1: baby back ribs $2.49/lb and the 2 lb jumbo shrimp ($14.64, banked). Three free Meal Deal items are on the list: a chopped salad kit, plastic forks and a Cowboy Cookie. Combo freebies: cheese tortellini and linguine. Food-safety check: nothing active touches this menu.",
+  adNote: "Ad through Tue 12/1: baby back ribs $2.49/lb and the 2 lb jumbo shrimp ($14.64, banked). Three free Meal Deal items are on the list: a chopped salad kit, plastic forks and a Cowboy Cookie. Combo freebies: cheese ravioli (the store picked it over tortellini) and mozzarella. Food-safety check: nothing active touches this menu.",
   shopDay: "Sunday Nov 29",
   meals: [
     {
@@ -47,24 +47,24 @@ const WEEK_DATA = {
       id: "tortellinibake",
       slot: "Dinner 2 · Wed Dec 2 — 5 incl. our guest",
       night: "2026-12-02",
-      title: "Baked Cheese Tortellini and Meatballs with Mozzarella and Parmesan, plus Bacon Caesar Salad",
-      time: "~45 min (15 hands-on)",
-      equipment: ["Oven", "9x13 baking dish", "Pot"],
-      cost: { est: 22.87, servings: 5, note: "PLANNED: $28.09 NEW SPEND — H-E-B Italian meatballs 35 oz $9.44 (half used, ~$4.72; the rest banks), cheese tortellini 19 oz FREE (Combo 84064135), Rao's Homemade Marinara 40 oz $11.26 (about 36 oz used, ~$10.13), mozzarella 8 oz FREE (Combo 84064243, with Saturday's diced bacon), Italian seasoning $1.13 (~$0.25 used), Bacon Caesar kits x2 $6.26 (sale). Banked at paid price ~$1.51: about 1.5 oz of the wk16 parmesan wedge." },
-      nutrition: { serving: "about 1.5 cups tortellini bake with 4 meatballs + 1.5 cups Caesar", calories: 860, protein: 40, carbs: 72, fat: 44 },
+      title: "Baked Cheese Ravioli and Meatballs with Mozzarella and Parmesan, plus Bacon Caesar Salad",
+      time: "~55 min (10 hands-on)",
+      equipment: ["Oven", "9x13 baking dish"],
+      cost: { est: 22.87, servings: 5, note: "PLANNED: $28.09 NEW SPEND — H-E-B Italian meatballs 35 oz $9.44 (half used, ~$4.72; the rest banks), cheese ravioli 19 oz FREE (Combo 84064135; the store picked ravioli), Rao's Homemade Marinara 40 oz $11.26 (about 36 oz used, ~$10.13), mozzarella 8 oz FREE (Combo 84064243, with Saturday's diced bacon), Italian seasoning $1.13 (~$0.25 used), Bacon Caesar kits x2 $6.26 (sale). Banked at paid price ~$1.51: about 1.5 oz of the wk16 parmesan wedge." },
+      nutrition: { serving: "about 1.5 cups ravioli bake with 4 meatballs + 1.5 cups Caesar", calories: 860, protein: 40, carbs: 72, fat: 44 },
       daytime: [
         "WED ~5:30 PM: start the bake (it goes in frozen-to-oven; nothing to thaw)"
       ],
-      summary: "A dump-and-bake: frozen cheese tortellini (parboiled 2 min) and half the bag of Italian meatballs in Rao's marinara, under mozzarella and parmesan, with two Bacon Caesar kits on the side.",
-      swapNote: "Adapted from the Buitoni bake (refrigerated tortellini, 12 oz meatballs, 4 servings) for frozen tortellini, about 17 oz frozen meatballs and 5 eaters: parboil the tortellini, thaw the meatballs in the microwave, and bake longer covered.",
+      summary: "A dump-and-bake: frozen cheese ravioli (straight from the freezer) and half the bag of Italian meatballs in Rao's marinara, under mozzarella and parmesan, with two Bacon Caesar kits on the side.",
+      swapNote: "Adapted from the Buitoni bake (refrigerated tortellini, 12 oz meatballs, 4 servings) for frozen ravioli (the store swapped it in for the tortellini), about 17 oz frozen meatballs and 5 eaters: no boiling, everything goes in frozen under plenty of sauce, and it bakes longer covered. A big-appetite night can use the second banked ravioli bag (+10 min covered).",
       links: [
         { label: "Buitoni — Tortellini and Meatball Bake (375°F, covered then uncovered)", url: "https://buitoni.com/recipes/tortellini-and-meatball-bake/", tag: "recipe" }
       ],
       recipe: {
         activeTime: "~15 min",
-        cookTime: "375°F: 20 min covered + 10 min uncovered (broil 2 min at the end if you like)",
+        cookTime: "375°F: 35 min covered + 10-15 min uncovered",
         ingredients: [
-          "1 bag H-E-B Frozen Cheese Tortellini, 19 oz (COMBO FREE)",
+          "1 bag H-E-B Frozen Cheese Ravioli, 19 oz (COMBO FREE; a second bag is banked)",
           "About 17 oz (half the 35 oz bag) H-E-B Italian-style meatballs (new), frozen",
           "About 36 oz Rao's Homemade Marinara (most of the 40 oz jar, new)",
           "2 cups shredded mozzarella (one 8 oz bag, new)",
@@ -73,13 +73,13 @@ const WEEK_DATA = {
           "2 H-E-B Bacon Caesar salad kits (new)"
         ],
         steps: [
-          "~5:30 PM: oven to 375°F. Microwave the meatballs 3-4 min to take the chill off; bring a pot of salted water to a boil.",
-          "Boil the frozen tortellini 2 min (it finishes in the oven) and drain.",
-          "In a 9x13, stir the tortellini, meatballs, sauce and Italian seasoning together; spread out.",
-          "Cover with foil and bake 20 min. Uncover, add the mozzarella and parmesan, and bake 10 min more until bubbly (broil 1-2 min for color).",
+          "~5:30 PM: oven to 375°F; spray a 9x13. Stir the Italian seasoning into the sauce and spread about 1 cup on the bottom.",
+          "Lay the frozen ravioli in one layer (no boiling). Tuck the frozen meatballs between them, halving any big ones.",
+          "Pour the rest of the sauce over so every ravioli is covered (bare spots stay hard).",
+          "Cover tightly with foil and bake 35 min. Uncover, add the mozzarella and parmesan, and bake 10-15 min more until bubbly and browned in spots. Done when a center meatball is hot through and a ravioli cuts easily.",
           "Toss the Caesar kits while it rests 5 min.",
           "KID CHECKPOINT: none needed; nothing here is spicy.",
-          "Cleanup: the pot, the colander, the 9x13."
+          "Cleanup: just the 9x13."
         ]
       }
     },
@@ -222,7 +222,7 @@ const WEEK_DATA = {
     ]},
     { section: "Frozen", aisle: "Frozen", items: [
       { name: "H-E-B Fully Cooked Frozen Beef & Pork Meatballs, Italian Style 35 oz (Wed half; bank half)", est: 9.44, note: "$9.44 VERIFIED. Combo Loco 84064135 anchor" },
-      { name: "H-E-B Frozen Cheese Tortellini, 19 oz (Wed)", est: 0, note: "COMBO FREE (coupon 84064135)" },
+      { name: "H-E-B Frozen Cheese Ravioli, 19 oz (Wed)", est: 0, note: "COMBO FREE (coupon 84064135)" },
       { name: "Adult frozen lunch meals x5 (H-E-B bowls: Smoked Brisket Mac x2, Spaghetti & Meatballs x2, Chicken Alfredo x1) (weekly)", est: 15.60, note: "$3.12 each VERIFIED" },
       { name: "H-E-B Natural Southern Style Chicken Nuggets, 24 oz (par restock)", est: 9.44, note: "$9.44 VERIFIED" },
       { name: "Stouffer's Pepperoni French Bread Pizza, 2 ct x3 (par restock)", est: 12.51, note: "$4.17 each VERIFIED" }
@@ -268,7 +268,7 @@ const WEEK_DATA = {
     {"name": "Bread, honey wheat, banked — Nature's Own, 20 oz", "qty": "1 loaf", "location": "freezer", "useBy": "2026-12-17", "note": "banked (not planned this week)"},
     {"name": "Chicken breast, banked — 1 bag from a 6 lb value pack", "qty": "1 bag", "location": "freezer", "useBy": "2026-12-30", "note": "FRI smotheredchicken: Fri smothered chicken, whole bag (~3 lb)"},
     {"name": "Corn ice cream — Lotte Oksusu", "qty": "3 each", "location": "freezer", "useBy": "2027-01-04", "note": "banked (not planned this week)"},
-    {"name": "Parmesan wedge — Sartori Classic, 5 oz ($5.03)", "qty": "1 wedge", "location": "fridge", "useBy": "2027-01-14", "note": "WED tortellinibake: Wed tortellini bake, about 1.5 oz"},
+    {"name": "Parmesan wedge — Sartori Classic, 5 oz ($5.03)", "qty": "1 wedge", "location": "fridge", "useBy": "2027-01-14", "note": "WED tortellinibake: Wed ravioli bake, about 1.5 oz"},
     {"name": "Chicken breast, bone-in split, banked — Hill Country Fare, ~1.6 lb", "qty": "1 half", "location": "freezer", "useBy": "2027-01-17", "note": "banked (not planned this week)"},
     {"name": "Tater tots — Ore-Ida, 32 oz", "qty": "0.25 bag", "location": "freezer", "useBy": "2027-02-01", "note": "banked (not planned this week)"},
     {"name": "Whipped topping — Cool Whip Extra Creamy, 8 oz", "qty": "1 tub", "location": "freezer", "useBy": "2027-02-01", "note": "banked (not planned this week)"},
