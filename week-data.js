@@ -224,7 +224,8 @@ const WEEK_DATA = {
       { name: "Kids' salty: Doritos Nacho Cheese, 9.25 oz", est: 4.17, note: "about 4.17 curbside (list 3.97, price cut)" },
       { name: "Kids' salty: Funyuns Onion Flavored Rings, 5.25 oz", est: 5.06, note: "about 5.06 curbside (list 4.82)" },
       { name: "Kids' sweet: OREO Chocolate Sandwich Cookies, Family Size x2", est: 10.44, note: "about 5.22 each curbside (list 4.97)" },
-      { name: "Kids' sweet: Chips Ahoy! Original, Family Size x2", est: 10.44, note: "about 5.22 each curbside (list 4.97)" }
+      { name: "Kids' sweet: Chips Ahoy! Original, Family Size x2", est: 10.44, note: "about 5.22 each curbside (list 4.97)" },
+      { name: "Kids' salty: Pirate's Booty Aged White Cheddar, Party Size 10 oz x2", est: 14.66, note: "about 7.33 each curbside (list 6.98). Party size only at #817; OK'd 12/5" }
     ]}
   ],
   groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$85; the fridge and pantry cover ~$16 of this week's dinners at paid price. Weekly standing buys: adult frozen meals, milk, cottage cheese, Cheddar Jalapeño Cheetos, 2 salty + 2 sweet per kid. Par restocks: nuggets, corn dogs, Chick-fil-A sauce, bread, cucumbers, water. Cola stock-up (price cut). Coupons clipped: 84053102 (Wolf chili -> free Fritos), chicken breast $1.50 off.",
