@@ -220,7 +220,11 @@ const WEEK_DATA = {
     { section: "Snacks & drinks", aisle: "Center store", items: [
       { name: "Cheetos Cheddar Jalapeño, 8.5 oz (adult snack, weekly)", est: 4.17, note: "~$4.17 (verified 11/27)" },
       { name: "H-E-B Zero Sugar Original Cola 24 pk x5 (STOCK-UP)", est: 44.50, note: "$8.90 each VERIFIED, price cut (reg $9.95): $0.371/can vs $0.41. 144 max - 24 on hand = 120 cans = 5 packs; replaces the 2 x 12 pk par restock" },
-      { name: "Hill Country Fare Purified Drinking Water, 40 pk (par restock)", est: 5.74, note: "~$5.74 (verified 11/27)" }
+      { name: "Hill Country Fare Purified Drinking Water, 40 pk (par restock)", est: 5.74, note: "~$5.74 (verified 11/27)" },
+      { name: "Kids' salty: Doritos Nacho Cheese, 9.25 oz", est: 4.17, note: "about 4.17 curbside (list 3.97, price cut)" },
+      { name: "Kids' salty: Funyuns Onion Flavored Rings, 5.25 oz", est: 5.06, note: "about 5.06 curbside (list 4.82)" },
+      { name: "Kids' sweet: OREO Chocolate Sandwich Cookies, Family Size x2", est: 10.44, note: "about 5.22 each curbside (list 4.97)" },
+      { name: "Kids' sweet: Chips Ahoy! Original, Family Size x2", est: 10.44, note: "about 5.22 each curbside (list 4.97)" }
     ]}
   ],
   groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$85; the fridge and pantry cover ~$16 of this week's dinners at paid price. Weekly standing buys: adult frozen meals, milk, cottage cheese, Cheddar Jalapeño Cheetos, 2 salty + 2 sweet per kid. Par restocks: nuggets, corn dogs, Chick-fil-A sauce, bread, cucumbers, water. Cola stock-up (price cut). Coupons clipped: 84053102 (Wolf chili -> free Fritos), chicken breast $1.50 off.",
