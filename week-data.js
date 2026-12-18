@@ -1,15 +1,15 @@
-// Week of 2026-12-21 (Christmas week) — generated 2026-12-18 (Fri) for a Sun 12/20 curbside shop, H-E-B Irving #817.
+// Week of 2026-12-21 (Christmas week) — generated 2026-12-18 (Fri) for a Sat 12/19 curbside shop (moved from Sun 12/20 on 12/18), H-E-B Irving #817.
 // Five cooked dinners, no flex night (OK'd 12/18): Sun 12/20 sous vide carnitas tacos, Mon hot dog night,
 // Tue ravioli meatball bake, Wed Frito pie, Sun 12/27 chicken bacon fettuccine alfredo. No dinners Thu 12/24 - Sat 12/26.
-// Pantry-and-freezer week: pork butt, ravioli kit, Wolf chili, alfredo jars, fettuccine, chicken and bacon are all on hand.
+// Pantry-and-freezer week: ravioli kit, Wolf chili, alfredo jars, fettuccine, chicken and bacon are all on hand.
 // The 5 carnitas lines were put on the heb.com list by hand 12/17-12/18 and are kept as-is (in-store list prices).
 // Prices VERIFIED 12/18 from heb.com search (curbside prices). Coupon 84057477 ($3 off $15 H-E-B brands) clipped, not netted.
 const WEEK_DATA = {
   week: "2026-12-21",
   title: "Week of Dec 21 — Sous Vide Carnitas Tacos, Hot Dog Night, Ravioli Meatball Bake, Frito Pie, and Chicken Bacon Alfredo",
-  store: "H-E-B Irving #817 · curbside Sun Dec 20",
+  store: "H-E-B Irving #817 · curbside Sat Dec 19",
   adNote: "Christmas week: no dinners planned Thu 12/24 through Sat 12/26. H-E-B Zero Sugar Cola 24 pk is on sale ($8.90, reg $9.95), so the cola shelf gets topped up. Martin's long rolls are on sale too. Food-safety check: nothing active touches this menu.",
-  shopDay: "Sunday Dec 20",
+  shopDay: "Saturday Dec 19",
   meals: [
     {
       id: "svcarnitas",
@@ -17,16 +17,17 @@ const WEEK_DATA = {
       night: "2026-12-20",
       title: "Sous Vide Carnitas Tacos on Flour Tortillas with Cilantro, Onion, Lime and Salsa",
       time: "~24 hr sous vide (hands-off), ~40 min hands-on",
-      equipment: ["Sous vide", "Large cast iron or the Blackstone", "Small saucepan"],
-      cost: { est: 24.66, servings: 5, note: "PLANNED: $13.62 NEW SPEND — on the list since 12/17: H-E-B Homestyle Flour Tortillas 20 ct x2 $5.96, navel oranges x2 $1.20, limes x4 $0.80, H-E-B cinnamon sticks $2.78, cilantro $0.50; plus about half the new Daisy squeeze sour cream ~$1.55 and 1 head of the new garlic ~$0.83. Banked at paid price ~$11.04: both H-E-B boneless pork butt packs, 5.81 lb $10.28 (12/13), 1 onion ~$0.76; bay leaves, salt, oil and salsa on hand. Leftover pork gets sealed and frozen Monday." },
+      equipment: ["Sous vide", "Oven broiler + rimmed sheet pan", "Small saucepan"],
+      cost: { est: 27.86, servings: 5, note: "PLANNED: $27.10 NEW SPEND — 2 H-E-B Boneless Pork for Carnitas Texas-Size Packs, ~8 lb $13.48 (bought fresh Sat 12/19, the old banked butt was tossed); on the list since 12/17: H-E-B Homestyle Flour Tortillas 20 ct x2 $5.96, navel oranges x2 $1.20, limes x4 $0.80, H-E-B cinnamon sticks $2.78, cilantro $0.50; plus about half the new Daisy squeeze sour cream ~$1.55 and 1 head of the new garlic ~$0.83. Banked at paid price ~$0.76: 1 onion; bay leaves, salt, oil and salsa on hand. Leftover pork gets sealed and frozen Monday." },
       nutrition: { serving: "3 flour tortillas with about 6 oz carnitas, onion, cilantro, salsa and sour cream", calories: 980, protein: 58, carbs: 72, fat: 50 },
       daytime: [
+        "SAT 12/19 PUT-AWAY: both carnitas pork packs go straight into the FRIDGE. Never freeze them",
         "SAT 12/19 ~6:00 PM: bag the pork with the salt, onion, garlic, orange, cinnamon and bay leaves; into the sous vide at 165°F (about 24 hr to Sunday dinner)",
-        "SUN ~5:00 PM: pull the bags, strain the juices into a saucepan and reduce; shred and crisp the pork",
+        "SUN ~5:00 PM: pull the bags, strain the juices into a saucepan and reduce; shred the pork and broil it crisp",
         "MON: seal and freeze the leftover pork (banked)"
       ],
-      summary: "Kenji's sous vide carnitas: pork butt cooked a full day at 165°F with orange, onion, garlic, cinnamon and bay, then shredded and crisped hard in a hot pan and tossed with its own reduced juices. Served on warm flour tortillas with cilantro, onion, lime and salsa. Kid path: plain pork in a tortilla.",
-      swapNote: "Serious Eats method as written, with both banked pork butt packs (5.81 lb) in two bags, vegetable oil for crisping in place of lard, and flour tortillas instead of corn.",
+      summary: "Kenji's sous vide carnitas: pork butt cooked a full day at 165°F with orange, onion, garlic, cinnamon and bay, then shredded, crisped under the broiler and tossed with its own reduced juices. Served on warm flour tortillas with cilantro, onion, lime and salsa. Kid path: plain pork in a tortilla.",
+      swapNote: "Serious Eats method as written (broiler finish), with 2 fresh H-E-B pre-cut carnitas packs (~8 lb) in two bags, vegetable oil for crisping in place of lard, and flour tortillas instead of corn.",
       links: [
         { label: "Serious Eats (Kenji) — Sous Vide Carnitas (Crispy Mexican-Style Pulled Pork)", url: "https://www.seriouseats.com/sous-vide-carnitas-crispy-mexican-style-pulled-pork-recipe", tag: "recipe" }
       ],
@@ -34,7 +35,7 @@ const WEEK_DATA = {
         activeTime: "~40 min (20 min Saturday, 20 min Sunday)",
         cookTime: "Sous vide 165°F about 24 hr; crisping ~15 min",
         ingredients: [
-          "2 packs H-E-B boneless pork butt, 5.81 lb total, thawed (on hand, thawing since 12/17)",
+          "2 packs H-E-B Boneless Pork for Carnitas (Texas-Size, ~8 lb total; pre-cut chunks), bought fresh Sat 12/19 and kept in the fridge (new)",
           "Kosher salt, about 1 tbsp per 2 lb (on hand)",
           "1 yellow onion, quartered (on hand)",
           "1 head garlic, cloves smashed (new)",
@@ -47,15 +48,15 @@ const WEEK_DATA = {
           "Diced onion, salsa taquera / salsa verde, Daisy squeeze sour cream (salsas on hand, sour cream new)"
         ],
         steps: [
-          "SATURDAY ~6 PM: cut the pork into 2-3 inch chunks and toss with the salt. Split it between two bags with the onion, garlic, orange, cinnamon and bay leaves.",
+          "SATURDAY ~6 PM: the pork is already in chunks (cut any very large pieces to 2-3 inches); toss with the salt. Split it between two bags with the onion, garlic, orange, cinnamon and bay leaves.",
           "Seal and cook at 165°F about 24 hr (Sunday ~5 PM is fine anywhere from 20-26 hr).",
           "SUNDAY ~5 PM: open the bags over a bowl; strain the juices into a small saucepan and boil until reduced to about half a cup. Discard the onion, orange, cinnamon and bay.",
           "Shred the pork into bite-size pieces with two forks.",
-          "Heat a thin layer of oil in the cast iron (or on the Blackstone) until shimmering. Crisp the pork in batches, pressing it flat, until browned and crunchy on the bottom, 4-5 min a batch. Don't crowd it.",
+          "Broiler: rack about 3 inches under the element, broiler on high. Spread the shredded pork on a foil-lined rimmed sheet pan with a drizzle of oil (or some of the fat from the bags) and broil about 10 min, flipping the pieces with a spoon now and then, until browned and crisp on most sides. Two pans or two rounds for this much pork. (Or crisp it in batches in the hot cast iron, 4-5 min a batch.)",
           "Toss the crisped pork with the reduced juices and a squeeze of the second orange.",
           "Warm the tortillas on the dry griddle. Serve with cilantro, diced onion, lime, salsa and sour cream. Kids: plain pork in a tortilla.",
           "Leftover pork: cool, seal and freeze Monday (banked).",
-          "Cleanup: the cast iron or griddle, the saucepan, the bags."
+          "Cleanup: the sheet pan, the saucepan, the bags."
         ]
       }
     },
@@ -215,7 +216,8 @@ const WEEK_DATA = {
   ],
   grocery: [
     { section: "Meat & deli", aisle: "Meat Market", items: [
-      { name: "Nathan's Bun Length Skinless Beef Franks, 8 ct (Mon)", est: 6.27, note: "$6.27 VERIFIED" }
+      { name: "Nathan's Bun Length Skinless Beef Franks, 8 ct (Mon)", est: 6.27, note: "$6.27 VERIFIED" },
+      { name: "H-E-B Boneless Pork for Carnitas, Texas-Size Pack, avg 3.99 lb x2 (Sun 12/20)", est: 13.48, note: "$6.74 each on sale ($1.69/lb, reg $2.49), in-store list price; curbside $7.06 each. Need ~6 lb x 1.15 pork-butt buffer = 6.9 lb; 2 packs ~8 lb. Pre-cut chunks. Replaces the old banked butt (never frozen, tossed 12/18). Fridge at put-away, never freeze" }
     ]},
     { section: "Frozen", aisle: "Frozen", items: [
       { name: "Hill Country Fare Frozen Crinkle Cut French Fries, 32 oz (Mon)", est: 3.12, note: "$3.12 VERIFIED. The freezer bag is used up on the 12/18 hot dogs" },
@@ -257,7 +259,7 @@ const WEEK_DATA = {
       { name: "Kids' sweet: Keebler Fudge Stripes, 11.5 oz", est: 3.80, note: "$3.80 VERIFIED" }
     ]}
   ],
-  groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$39; the freezer and pantry cover ~$77 of this week's dinners at paid price (pork butt, the whole ravioli kit, Wolf chili, alfredo jars, fettuccine, chicken, bacon). Weekly standing buys: adult frozen meals, milk, cottage cheese, Cheddar Jalapeño Cheetos, 2 salty + 2 sweet per kid. Par restocks: water, nuggets, sandwich bread, flour tortillas. Cola: sale stock-up to the 144-can cap. Coupon clipped: 84057477 ($3 off $15 H-E-B brands, through 12/24), not netted.",
+  groceryNote: "PLANNED: see the plan doc for the total. Dinners new spend ~$52 (incl. the fresh carnitas pork); the freezer and pantry cover ~$67 of this week's dinners at paid price (the whole ravioli kit, Wolf chili, alfredo jars, fettuccine, chicken, bacon). Weekly standing buys: adult frozen meals, milk, cottage cheese, Cheddar Jalapeño Cheetos, 2 salty + 2 sweet per kid. Par restocks: water, nuggets, sandwich bread, flour tortillas. Cola: sale stock-up to the 144-can cap. Coupon clipped: 84057477 ($3 off $15 H-E-B brands, through 12/24), not netted.",
   bank: [
     {"name": "Bread, honey wheat, banked — Nature's Own, 20 oz", "qty": "1 loaf", "location": "freezer", "useBy": "2026-12-17", "note": "banked (not planned this week)"},
     {"name": "Frozen lunch meals — assorted single-serve", "qty": "5 meal", "location": "freezer", "useBy": "2026-12-20", "note": "banked (not planned this week)"},
@@ -271,7 +273,6 @@ const WEEK_DATA = {
     {"name": "Chicken nuggets — H-E-B Southern style, 24 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-02-16", "note": "banked (not planned this week)"},
     {"name": "Corn dogs — State Fair, 22 ct", "qty": "19 corn dog", "location": "freezer", "useBy": "2027-02-16", "note": "banked (not planned this week)"},
     {"name": "H-E-B Dry Cured Diced Bacon, 12 oz", "qty": "1 pack", "location": "freezer", "useBy": "2027-02-17", "note": "SUN chickenalfredo: Sun 12/27 alfredo, 12 oz pack"},
-    {"name": "H-E-B Boneless Pork Butt Roast, 2 packs (5.81 lb total)", "qty": "5.81 lb", "location": "freezer", "useBy": "2027-03-13", "note": "SUN svcarnitas: Sun carnitas, both packs 5.81 lb (leftovers frozen Mon)"},
     {"name": "H-E-B Frozen Cheese Ravioli, 19 oz", "qty": "2 bag", "location": "freezer", "useBy": "2027-03-13", "note": "TUE raviolibake: Tue ravioli bake, 2 bags"},
     {"name": "Meatballs, Italian beef & pork — H-E-B, 35 oz bag", "qty": "0.5 bag", "location": "freezer", "useBy": "2027-04-17", "note": "TUE raviolibake: Tue ravioli bake, half bag"},
     {"name": "Broccoli in cheese sauce — H-E-B steamable, 12 oz", "qty": "1 bag", "location": "freezer", "useBy": "2027-05-01", "note": "banked (not planned this week)"},
